@@ -1,0 +1,34 @@
+modality,model,label,validation_macro_f1,best_R0,best_R0_R2,source
+E1,LightGBM,LightGBM (R0),0.10333333164453506,False,False,measured
+E1,LogReg,Logistic regression (R0),0.17838828265666962,True,True,measured
+E1,MLP,MLP (R0),0.15449798107147217,False,False,measured
+E1,NOTEARS-MB,NOTEARS Markov blanket (R2),0.012500000186264515,False,False,measured
+E1,TorchMLP,"Torch MLP (R0, IG host)",0.15594986081123352,False,False,measured
+E1,VREx,V-REx (R2),0.13972528278827667,False,False,measured
+E1,XGBoost,XGBoost (R0),0.04577777907252312,False,False,measured
+E1,cmt,CausalMal-TraceX,0.04339535906910896,False,False,measured
+E1,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.1349494904279709,False,False,measured
+E1,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.05997354909777641,False,False,measured
+E1,deep0,Transformer (R0),0.0869370698928833,False,False,measured
+E2,LightGBM,LightGBM (R0),0.2119007110595703,True,False,measured
+E2,LogReg,Logistic regression (R0),0.2014644593000412,False,False,measured
+E2,MLP,MLP (R0),0.17817825078964233,False,False,measured
+E2,NOTEARS-MB,NOTEARS Markov blanket (R2),0.08303571492433548,False,False,measured
+E2,TorchMLP,"Torch MLP (R0, IG host)",0.17943349480628967,False,False,measured
+E2,VREx,V-REx (R2),0.2537180185317993,False,True,measured
+E2,XGBoost,XGBoost (R0),0.1962355226278305,False,False,measured
+E2,cmt,CausalMal-TraceX,0.25303202867507935,False,False,measured
+E2,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.250171422958374,False,False,measured
+E2,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.17895369231700897,False,False,measured
+E2,deep0,MLP head (R0),0.180808886885643,False,False,measured
+E3,LightGBM,LightGBM (R0),0.09397049248218536,False,False,measured
+E3,LogReg,Logistic regression (R0),0.05710814148187637,False,False,measured
+E3,MLP,MLP (R0),0.07119011878967285,False,False,measured
+E3,NOTEARS-MB,NOTEARS Markov blanket (R2),0.029118772596120834,False,False,measured
+E3,TorchMLP,"Torch MLP (R0, IG host)",0.11365889012813568,False,False,measured
+E3,VREx,V-REx (R2),0.11796426773071289,False,True,measured
+E3,XGBoost,XGBoost (R0),0.07651574164628983,False,False,measured
+E3,cmt,CausalMal-TraceX,0.1138162761926651,False,False,measured
+E3,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.12585201859474182,False,False,measured
+E3,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.12026254832744598,False,False,measured
+E3,deep0,MLP head (R0),0.11311628669500351,True,False,measured

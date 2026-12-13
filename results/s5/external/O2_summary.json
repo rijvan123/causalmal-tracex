@@ -1,0 +1,46 @@
+{
+ "files": 278,
+ "files_with_windows": 256,
+ "positives": 8,
+ "events_used": 4846,
+ "raw_records": 37364,
+ "parse_errors": 0,
+ "rule_tp": 4,
+ "rule_fp": 28,
+ "seconds": 139.32937216758728,
+ "labels": [
+  [
+   "AutomatedTestingTools/Malware/DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+   "timestomping (T1070.006)"
+  ],
+  [
+   "Defense Evasion/DE_104_system_log_cleared.evtx",
+   "log clearing (T1685.005)"
+  ],
+  [
+   "Defense Evasion/DE_1102_security_log_cleared.evtx",
+   "log clearing (T1685.005)"
+  ],
+  [
+   "Defense Evasion/DE_EventLog_Service_Crashed.evtx",
+   "logging disabled (T1685.001/T1685)"
+  ],
+  [
+   "Defense Evasion/DE_WinEventLogSvc_Crash_System_7036.evtx",
+   "logging disabled (T1685.001/T1685)"
+  ],
+  [
+   "Defense Evasion/DE_remote_eventlog_svc_crash_byt3bl33d3r_sysmon_17_1_3.evtx",
+   "logging disabled (T1685.001/T1685)"
+  ],
+  [
+   "Defense Evasion/de_PsScriptBlockLogging_disabled_sysmon12_13.evtx",
+   "logging disabled (T1685.001/T1685)"
+  ],
+  [
+   "Defense Evasion/sysmon_2_11_evasion_timestomp_MACE.evtx",
+   "timestomping (T1070.006)"
+  ]
+ ],
+ "note": "rule detection rates use Clopper-Pearson 95% intervals; AUC uses DeLong 95% intervals; the gate's OOD check is not applicable on E1 (81 calibration records < 99, S3 D4), so O2 files are scored by the mechanism NLL itself; 'auc' holds the rate in the rate rows"
+}

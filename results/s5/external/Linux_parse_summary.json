@@ -1,0 +1,9 @@
+{
+ "logs": 118,
+ "events": 709618,
+ "records": 116,
+ "records_with_windows": 116,
+ "parse_errors": 0,
+ "no_namespace_fixed": 709534,
+ "raw_events": 709618
+}

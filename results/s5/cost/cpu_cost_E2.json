@@ -1,0 +1,24 @@
+{
+ "modality": "E2",
+ "cores": [
+  0,
+  1
+ ],
+ "torch_threads": 2,
+ "train_head_s": 7.692066669464111,
+ "train_graph_mech_s": 11.180687665939331,
+ "train_total_s": 18.910858869552612,
+ "epochs_head": 40,
+ "epochs_mech": 40,
+ "train_job_s": 19.05228543281555,
+ "calibration_bounds_s": 0.5690882205963135,
+ "calibration_bounds_labels": 9,
+ "verify_s_per_attribution": {
+  "2": 0.0013199607531229655,
+  "5": 0.0014189441998799643,
+  "10": 0.002427232265472412,
+  "20": 0.0028215209643046063
+ },
+ "n_attributions_timed": 60,
+ "seconds": 20.18418049812317
+}

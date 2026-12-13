@@ -1,0 +1,12 @@
+attack,trials,detected,detection_rate,detection_rate_pinned_key
+edit_field,200,200,1.0,1.0
+swap_digest,200,200,1.0,1.0
+delete_entry,200,200,1.0,1.0
+reorder,200,200,1.0,1.0
+insert_forged,200,200,1.0,1.0
+truncate,200,200,1.0,1.0
+forge_signature,200,200,1.0,1.0
+relabel_cf_as_observed,200,200,1.0,1.0
+relabel_cf_as_observed_recomputed_chain,200,200,1.0,1.0
+edit_recomputed_chain,200,200,1.0,1.0
+rewrite_resign_new_key,200,0,0.0,1.0

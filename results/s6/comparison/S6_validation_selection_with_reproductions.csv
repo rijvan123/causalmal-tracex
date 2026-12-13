@@ -1,0 +1,41 @@
+modality,model,label,validation_macro_f1,best_R0,best_R0_R2,source,origin,n_seeds,tier,rank_among_R0_R2,would_be_selected_if_pooled
+E1,LightGBM,LightGBM (R0),0.103333331644535,False,False,measured,S5,,R0,6.0,False
+E1,LogReg,Logistic regression (R0),0.1783882826566696,True,True,measured,S5,,R0,1.0,True
+E1,MLP,MLP (R0),0.1544979810714721,False,False,measured,S5,,R0,4.0,False
+E1,NOTEARS-MB,NOTEARS Markov blanket (R2),0.0125000001862645,False,False,measured,S5,,R2,10.0,False
+E1,TorchMLP,"Torch MLP (R0, IG host)",0.1559498608112335,False,False,measured,S5,,R0,2.0,False
+E1,VREx,V-REx (R2),0.1397252827882766,False,False,measured,S5,,R2,5.0,False
+E1,XGBoost,XGBoost (R0),0.0457777790725231,False,False,measured,S5,,R0,8.0,False
+E1,cmt,CausalMal-TraceX,0.0433953590691089,False,False,measured,S5,,CausalMal-TraceX,,False
+E1,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.1349494904279709,False,False,measured,S5,,CausalMal-TraceX,,False
+E1,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.0599735490977764,False,False,measured,S5,,CausalMal-TraceX,,False
+E1,deep0,Transformer (R0),0.0869370698928833,False,False,measured,S5,,R0,7.0,False
+E2,LightGBM,LightGBM (R0),0.2119007110595703,True,False,measured,S5,,R0,3.0,False
+E2,LogReg,Logistic regression (R0),0.2014644593000412,False,False,measured,S5,,R0,4.0,False
+E2,MLP,MLP (R0),0.1781782507896423,False,False,measured,S5,,R0,8.0,False
+E2,NOTEARS-MB,NOTEARS Markov blanket (R2),0.0830357149243354,False,False,measured,S5,,R2,10.0,False
+E2,TorchMLP,"Torch MLP (R0, IG host)",0.1794334948062896,False,False,measured,S5,,R0,7.0,False
+E2,VREx,V-REx (R2),0.2537180185317993,False,True,measured,S5,,R2,2.0,False
+E2,XGBoost,XGBoost (R0),0.1962355226278305,False,False,measured,S5,,R0,5.0,False
+E2,cmt,CausalMal-TraceX,0.2530320286750793,False,False,measured,S5,,CausalMal-TraceX,,False
+E2,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.250171422958374,False,False,measured,S5,,CausalMal-TraceX,,False
+E2,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.1789536923170089,False,False,measured,S5,,CausalMal-TraceX,,False
+E2,deep0,MLP head (R0),0.180808886885643,False,False,measured,S5,,R0,6.0,False
+E3,LightGBM,LightGBM (R0),0.0939704924821853,False,False,measured,S5,,R0,5.0,False
+E3,LogReg,Logistic regression (R0),0.0571081414818763,False,False,measured,S5,,R0,8.0,False
+E3,MLP,MLP (R0),0.0711901187896728,False,False,measured,S5,,R0,7.0,False
+E3,NOTEARS-MB,NOTEARS Markov blanket (R2),0.0291187725961208,False,False,measured,S5,,R2,11.0,False
+E3,TorchMLP,"Torch MLP (R0, IG host)",0.1136588901281356,False,False,measured,S5,,R0,3.0,False
+E3,VREx,V-REx (R2),0.1179642677307128,False,True,measured,S5,,R2,2.0,False
+E3,XGBoost,XGBoost (R0),0.0765157416462898,False,False,measured,S5,,R0,6.0,False
+E3,cmt,CausalMal-TraceX,0.1138162761926651,False,False,measured,S5,,CausalMal-TraceX,,False
+E3,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.1258520185947418,False,False,measured,S5,,CausalMal-TraceX,,False
+E3,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.1202625483274459,False,False,measured,S5,,CausalMal-TraceX,,False
+E3,deep0,MLP head (R0),0.1131162866950035,True,False,measured,S5,,R0,4.0,False
+E1,VREx-DomainBed,"V-REx, DomainBed public code (R2 reproduced)",0.15469352900981903,,,measured,S6 public code,5.0,R2,3.0,False
+E1,NOTEARS-authors-MB,"NOTEARS, authors' public code + Markov blanket (R2 reproduced)",0.03928571194410324,,,measured,S6 public code,1.0,R2,9.0,False
+E2,VREx-DomainBed,"V-REx, DomainBed public code (R2 reproduced)",0.27165308594703674,,,measured,S6 public code,5.0,R2,1.0,True
+E2,NOTEARS-authors-MB,"NOTEARS, authors' public code + Markov blanket (R2 reproduced)",0.14986282587051392,,,measured,S6 public code,1.0,R2,9.0,False
+E3,VREx-DomainBed,"V-REx, DomainBed public code (R2 reproduced)",0.1380295604467392,,,measured,S6 public code,5.0,R2,1.0,True
+E3,NOTEARS-authors-MB,"NOTEARS, authors' public code + Markov blanket (R2 reproduced)",0.030188679695129395,,,measured,S6 public code,1.0,R2,10.0,False
+E3,LightGBM-MOTIF,"LightGBM, MOTIF public benchmark configuration (reference reproduced)",0.05098039284348488,,,measured,S6 public code,1.0,R0,9.0,False

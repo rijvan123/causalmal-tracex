@@ -1,0 +1,8 @@
+{
+ "merkle_root": "2a893c6d2cb0af98f3e037c0acfb9251c9d93759b2029179a46fa6f9660f0551",
+ "n_entries": 118,
+ "timestamp": "2026-12-10T00:58:07Z",
+ "signature_ed25519": "ce0c86a83242ffce195b22c6720c61f227d1e9b74c9a5fcdbf0ffed7210cb4c5d5d6e6cfa342d4bed3423c56bd7675599d9c148b044811c181fa98217e07a209",
+ "public_key_ed25519": "f24eecf685380b68f7d36b35f88116add1a93e51ee8a43ec98d12ab5b9c25903",
+ "signing": "local Ed25519 key; no RFC 3161 service"
+}

@@ -1,0 +1,147 @@
+kind,src_group,dst_group,seeds_present,node_edges_mean,stability,modality,prior_relation,node_edge_jaccard_mean_over_seed_pairs,source
+contemporaneous,file,file,5,1.6,1.0,E1,within group,0.3660616712462784,measured
+contemporaneous,file,logging_sensor_control,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,file,network,4,2.25,0.8,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,file,recording,4,1.75,0.8,E1,recording flags,0.3660616712462784,measured
+contemporaneous,logging_sensor_control,logging_sensor_control,2,1.0,0.4,E1,within group,0.3660616712462784,measured
+contemporaneous,logging_sensor_control,recording,1,1.0,0.2,E1,recording flags,0.3660616712462784,measured
+contemporaneous,logon_privilege,logon_privilege,1,1.0,0.2,E1,within group,0.3660616712462784,measured
+contemporaneous,logon_privilege,other,4,1.25,0.8,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,logon_privilege,recording,3,1.0,0.6,E1,recording flags,0.3660616712462784,measured
+contemporaneous,module_driver_load,logging_sensor_control,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,module_driver_load,module_driver_load,5,3.2,1.0,E1,within group,0.3660616712462784,measured
+contemporaneous,network,file,4,1.0,0.8,E1,against tactic order,0.3660616712462784,measured
+contemporaneous,network,network,5,2.6,1.0,E1,within group,0.3660616712462784,measured
+contemporaneous,network,recording,2,1.5,0.4,E1,recording flags,0.3660616712462784,measured
+contemporaneous,other,recording,3,1.0,0.6,E1,recording flags,0.3660616712462784,measured
+contemporaneous,process_access_injection,file,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_access_injection,network,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_access_injection,other,3,1.6666666666666667,0.6,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_access_injection,recording,2,1.0,0.4,E1,recording flags,0.3660616712462784,measured
+contemporaneous,process_execution,file,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_execution,module_driver_load,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_execution,network,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_execution,other,2,1.5,0.4,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_execution,process_access_injection,4,1.25,0.8,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_execution,process_execution,5,2.4,1.0,E1,within group,0.3660616712462784,measured
+contemporaneous,process_execution,recording,5,2.6,1.0,E1,recording flags,0.3660616712462784,measured
+contemporaneous,process_execution,registry,5,1.2,1.0,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,process_execution,script_command,4,2.5,0.8,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,recording,recording,5,1.0,1.0,E1,recording flags,0.3660616712462784,measured
+contemporaneous,registry,logging_sensor_control,5,1.8,1.0,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,registry,recording,2,1.0,0.4,E1,recording flags,0.3660616712462784,measured
+contemporaneous,registry,registry,5,2.4,1.0,E1,within group,0.3660616712462784,measured
+contemporaneous,script_command,logon_privilege,3,1.6666666666666667,0.6,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,script_command,other,5,1.6,1.0,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,script_command,process_execution,2,1.0,0.4,E1,against tactic order,0.3660616712462784,measured
+contemporaneous,script_command,recording,5,3.2,1.0,E1,recording flags,0.3660616712462784,measured
+contemporaneous,script_command,script_command,5,3.6,1.0,E1,within group,0.3660616712462784,measured
+contemporaneous,service_task,other,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+contemporaneous,wmi_pipes,wmi_pipes,3,1.0,0.6,E1,within group,0.3660616712462784,measured
+lag-one,file,file,5,2.8,1.0,E1,within group,0.3660616712462784,measured
+lag-one,file,logging_sensor_control,2,1.0,0.4,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,file,logon_privilege,2,1.0,0.4,E1,same tactic rank,0.3660616712462784,measured
+lag-one,file,module_driver_load,1,1.0,0.2,E1,against tactic order,0.3660616712462784,measured
+lag-one,file,network,3,1.3333333333333333,0.6,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,file,other,2,1.0,0.4,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,file,process_execution,4,1.25,0.8,E1,against tactic order,0.3660616712462784,measured
+lag-one,file,recording,3,1.0,0.6,E1,recording flags,0.3660616712462784,measured
+lag-one,file,script_command,3,1.0,0.6,E1,against tactic order,0.3660616712462784,measured
+lag-one,file,service_task,4,2.0,0.8,E1,same tactic rank,0.3660616712462784,measured
+lag-one,logging_sensor_control,process_access_injection,2,1.0,0.4,E1,against tactic order,0.3660616712462784,measured
+lag-one,logon_privilege,other,2,1.0,0.4,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,logon_privilege,script_command,4,1.0,0.8,E1,against tactic order,0.3660616712462784,measured
+lag-one,module_driver_load,file,2,1.0,0.4,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,module_driver_load,other,5,1.0,1.0,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,module_driver_load,service_task,2,1.5,0.4,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,network,file,5,1.6,1.0,E1,against tactic order,0.3660616712462784,measured
+lag-one,network,logon_privilege,1,1.0,0.2,E1,against tactic order,0.3660616712462784,measured
+lag-one,network,network,5,1.6,1.0,E1,within group,0.3660616712462784,measured
+lag-one,network,other,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,network,process_execution,1,1.0,0.2,E1,against tactic order,0.3660616712462784,measured
+lag-one,network,script_command,1,1.0,0.2,E1,against tactic order,0.3660616712462784,measured
+lag-one,network,service_task,1,1.0,0.2,E1,against tactic order,0.3660616712462784,measured
+lag-one,other,logon_privilege,3,2.0,0.6,E1,against tactic order,0.3660616712462784,measured
+lag-one,other,other,5,2.6,1.0,E1,within group,0.3660616712462784,measured
+lag-one,other,process_access_injection,1,1.0,0.2,E1,against tactic order,0.3660616712462784,measured
+lag-one,process_access_injection,logon_privilege,5,1.8,1.0,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,process_access_injection,other,5,2.6,1.0,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,process_access_injection,process_access_injection,5,1.0,1.0,E1,within group,0.3660616712462784,measured
+lag-one,process_access_injection,process_execution,4,1.25,0.8,E1,against tactic order,0.3660616712462784,measured
+lag-one,process_access_injection,script_command,5,1.8,1.0,E1,against tactic order,0.3660616712462784,measured
+lag-one,process_access_injection,service_task,4,1.0,0.8,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,process_execution,logon_privilege,4,2.5,0.8,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,process_execution,other,5,2.6,1.0,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,process_execution,process_execution,5,4.4,1.0,E1,within group,0.3660616712462784,measured
+lag-one,process_execution,script_command,5,3.8,1.0,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,process_execution,service_task,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,registry,logging_sensor_control,2,1.0,0.4,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,registry,registry,5,1.0,1.0,E1,within group,0.3660616712462784,measured
+lag-one,script_command,logon_privilege,1,1.0,0.2,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,script_command,other,5,3.8,1.0,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,script_command,script_command,5,3.4,1.0,E1,within group,0.3660616712462784,measured
+lag-one,wmi_pipes,logging_sensor_control,5,1.0,1.0,E1,forward in tactic order,0.3660616712462784,measured
+lag-one,wmi_pipes,process_access_injection,1,1.0,0.2,E1,against tactic order,0.3660616712462784,measured
+contemporaneous,callbacks,callbacks,5,1.0,1.0,E2,,0.2906249788304348,measured
+contemporaneous,callbacks,modules,5,1.0,1.0,E2,,0.2906249788304348,measured
+contemporaneous,dlllist,dlllist,5,1.0,1.0,E2,,0.2906249788304348,measured
+contemporaneous,dlllist,handles,1,1.0,0.2,E2,,0.2906249788304348,measured
+contemporaneous,dlllist,ldrmodules,2,1.0,0.4,E2,,0.2906249788304348,measured
+contemporaneous,dlllist,pslist,1,1.0,0.2,E2,,0.2906249788304348,measured
+contemporaneous,dlllist,svcscan,2,1.0,0.4,E2,,0.2906249788304348,measured
+contemporaneous,handles,handles,5,4.6,1.0,E2,,0.2906249788304348,measured
+contemporaneous,handles,modules,4,1.75,0.8,E2,,0.2906249788304348,measured
+contemporaneous,handles,pslist,5,1.8,1.0,E2,,0.2906249788304348,measured
+contemporaneous,handles,svcscan,4,1.5,0.8,E2,,0.2906249788304348,measured
+contemporaneous,ldrmodules,dlllist,4,1.75,0.8,E2,,0.2906249788304348,measured
+contemporaneous,ldrmodules,handles,3,2.0,0.6,E2,,0.2906249788304348,measured
+contemporaneous,ldrmodules,ldrmodules,5,6.4,1.0,E2,,0.2906249788304348,measured
+contemporaneous,ldrmodules,pslist,1,1.0,0.2,E2,,0.2906249788304348,measured
+contemporaneous,ldrmodules,svcscan,3,1.0,0.6,E2,,0.2906249788304348,measured
+contemporaneous,malfind,handles,1,1.0,0.2,E2,,0.2906249788304348,measured
+contemporaneous,malfind,malfind,5,4.6,1.0,E2,,0.2906249788304348,measured
+contemporaneous,pslist,dlllist,4,1.25,0.8,E2,,0.2906249788304348,measured
+contemporaneous,pslist,handles,5,4.4,1.0,E2,,0.2906249788304348,measured
+contemporaneous,pslist,malfind,4,1.0,0.8,E2,,0.2906249788304348,measured
+contemporaneous,pslist,modules,5,1.0,1.0,E2,,0.2906249788304348,measured
+contemporaneous,pslist,svcscan,5,1.8,1.0,E2,,0.2906249788304348,measured
+contemporaneous,psxview,handles,1,1.0,0.2,E2,,0.2906249788304348,measured
+contemporaneous,psxview,psxview,5,17.2,1.0,E2,,0.2906249788304348,measured
+contemporaneous,svcscan,callbacks,5,1.6,1.0,E2,,0.2906249788304348,measured
+contemporaneous,svcscan,handles,2,1.0,0.4,E2,,0.2906249788304348,measured
+contemporaneous,svcscan,modules,3,1.0,0.6,E2,,0.2906249788304348,measured
+contemporaneous,svcscan,svcscan,5,4.8,1.0,E2,,0.2906249788304348,measured
+contemporaneous,byte_entropy,byte_histogram,2,1.0,0.4,E3,,0.24816346328474476,measured
+contemporaneous,byte_entropy,exports,3,1.0,0.6,E3,,0.24816346328474476,measured
+contemporaneous,byte_entropy,header,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,byte_entropy,section,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,byte_entropy,strings,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,byte_histogram,byte_entropy,3,1.0,0.6,E3,,0.24816346328474476,measured
+contemporaneous,byte_histogram,exports,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,byte_histogram,header,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,byte_histogram,imports,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,byte_histogram,section,3,1.0,0.6,E3,,0.24816346328474476,measured
+contemporaneous,byte_histogram,strings,3,1.0,0.6,E3,,0.24816346328474476,measured
+contemporaneous,data_directories,exports,2,1.0,0.4,E3,,0.24816346328474476,measured
+contemporaneous,data_directories,general,2,1.0,0.4,E3,,0.24816346328474476,measured
+contemporaneous,data_directories,header,4,1.0,0.8,E3,,0.24816346328474476,measured
+contemporaneous,data_directories,imports,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,data_directories,section,4,1.0,0.8,E3,,0.24816346328474476,measured
+contemporaneous,general,data_directories,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,general,exports,5,1.0,1.0,E3,,0.24816346328474476,measured
+contemporaneous,general,header,2,1.0,0.4,E3,,0.24816346328474476,measured
+contemporaneous,general,imports,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,general,section,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,general,strings,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,header,exports,3,1.0,0.6,E3,,0.24816346328474476,measured
+contemporaneous,header,section,2,1.0,0.4,E3,,0.24816346328474476,measured
+contemporaneous,imports,data_directories,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,imports,exports,4,1.0,0.8,E3,,0.24816346328474476,measured
+contemporaneous,imports,header,2,1.0,0.4,E3,,0.24816346328474476,measured
+contemporaneous,imports,section,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,imports,strings,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,section,exports,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,section,header,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,strings,byte_histogram,1,1.0,0.2,E3,,0.24816346328474476,measured
+contemporaneous,strings,exports,2,1.0,0.4,E3,,0.24816346328474476,measured
+contemporaneous,strings,section,1,1.0,0.2,E3,,0.24816346328474476,measured

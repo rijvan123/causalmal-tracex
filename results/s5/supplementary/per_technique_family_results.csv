@@ -1,0 +1,115 @@
+modality,model,label,class,n_test,f1_mean,f1_sd,source
+E1,cmt,CausalMal-TraceX,T1003,8,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1021,19,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1036,14,0.03773584961891174,0.08437991887331009,measured
+E1,cmt,CausalMal-TraceX,T1047,3,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1053,7,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1055,3,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1059,21,0.1082339659333229,0.06789929419755936,measured
+E1,cmt,CausalMal-TraceX,T1087,3,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1110,2,0.05541125684976578,0.08181703835725784,measured
+E1,cmt,CausalMal-TraceX,T1112,7,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1135,1,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1218,10,0.03422459959983826,0.04862417280673981,measured
+E1,cmt,CausalMal-TraceX,T1484,1,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1485,1,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1543,2,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1546,7,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1547,4,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1548,2,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1555,2,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1558,6,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1566,4,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1574,8,0.0,0.0,measured
+E1,cmt,CausalMal-TraceX,T1685,14,0.046264998614788055,0.02838991768658161,measured
+E1,LogReg,Logistic regression (R0),T1003,8,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1021,19,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1036,14,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1047,3,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1053,7,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1055,3,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1059,21,0.1599999964237213,0.0,measured
+E1,LogReg,Logistic regression (R0),T1087,3,0.3333333432674408,0.0,measured
+E1,LogReg,Logistic regression (R0),T1110,2,0.3333333432674408,0.0,measured
+E1,LogReg,Logistic regression (R0),T1112,7,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1135,1,0.3333333432674408,0.0,measured
+E1,LogReg,Logistic regression (R0),T1218,10,0.08695652335882187,0.0,measured
+E1,LogReg,Logistic regression (R0),T1484,1,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1485,1,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1543,2,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1546,7,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1547,4,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1548,2,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1555,2,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1558,6,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1566,4,0.222222238779068,1.666000493116826e-08,measured
+E1,LogReg,Logistic regression (R0),T1574,8,0.0,0.0,measured
+E1,LogReg,Logistic regression (R0),T1685,14,0.05263157933950424,0.0,measured
+E2,cmt,CausalMal-TraceX,180solutions,1698,0.027545209974050522,0.006617494858801365,measured
+E2,cmt,CausalMal-TraceX,Ako,1879,0.0,0.0,measured
+E2,cmt,CausalMal-TraceX,CWS,1849,0.19421625137329102,0.029683949425816536,measured
+E2,cmt,CausalMal-TraceX,Conti,1827,0.0,0.0,measured
+E2,cmt,CausalMal-TraceX,Emotet,1177,0.05088575556874275,0.01331367064267397,measured
+E2,cmt,CausalMal-TraceX,Gator,1970,0.0,0.0,measured
+E2,cmt,CausalMal-TraceX,Maze,1594,0.05975649878382683,0.04374018684029579,measured
+E2,cmt,CausalMal-TraceX,Pysa,1597,0.013501277193427086,0.0035081887617707253,measured
+E2,cmt,CausalMal-TraceX,Reconyc,20,0.0033983017783612013,0.0012054707622155547,measured
+E2,cmt,CausalMal-TraceX,Scar,20,0.004878139588981867,0.0034454246051609516,measured
+E2,cmt,CausalMal-TraceX,Shade,1912,0.028682708740234375,0.008262173272669315,measured
+E2,cmt,CausalMal-TraceX,TIBS,1346,0.47501128911972046,0.006995508912950754,measured
+E2,cmt,CausalMal-TraceX,Transponder,2183,0.0,0.0,measured
+E2,cmt,CausalMal-TraceX,Zeus,1101,0.008339552208781242,0.007751917466521263,measured
+E2,cmt,CausalMal-TraceX,benign,20781,0.9973797798156738,0.001036851666867733,measured
+E2,VREx,V-REx (R2),180solutions,1698,0.029953232035040855,0.0031753836665302515,measured
+E2,VREx,V-REx (R2),Ako,1879,0.0,0.0,measured
+E2,VREx,V-REx (R2),CWS,1849,0.2212555855512619,0.027868282049894333,measured
+E2,VREx,V-REx (R2),Conti,1827,0.0,0.0,measured
+E2,VREx,V-REx (R2),Emotet,1177,0.05097007751464844,0.013995887711644173,measured
+E2,VREx,V-REx (R2),Gator,1970,0.0,0.0,measured
+E2,VREx,V-REx (R2),Maze,1594,0.05737193673849106,0.049304161220788956,measured
+E2,VREx,V-REx (R2),Pysa,1597,0.01471102423965931,0.00713955145329237,measured
+E2,VREx,V-REx (R2),Reconyc,20,0.0021618858445435762,0.001286679762415588,measured
+E2,VREx,V-REx (R2),Scar,20,0.003994602710008621,0.001950907171703875,measured
+E2,VREx,V-REx (R2),Shade,1912,0.0298153106123209,0.008436559699475765,measured
+E2,VREx,V-REx (R2),TIBS,1346,0.44293832778930664,0.07072211056947708,measured
+E2,VREx,V-REx (R2),Transponder,2183,0.00036396723589859903,0.0008138555567711592,measured
+E2,VREx,V-REx (R2),Zeus,1101,0.004600146319717169,0.004686072934418917,measured
+E2,VREx,V-REx (R2),benign,20781,0.9975153207778931,0.00047581258695572615,measured
+E3,cmt,CausalMal-TraceX,108,3,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,116,2,0.01904761977493763,0.04259176924824715,measured
+E3,cmt,CausalMal-TraceX,126,8,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,139,1,0.10606060922145844,0.09701703488826752,measured
+E3,cmt,CausalMal-TraceX,181,103,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,218,5,0.808080792427063,0.14615954458713531,measured
+E3,cmt,CausalMal-TraceX,247,3,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,261,2,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,30,49,0.0232277549803257,0.034486908465623856,measured
+E3,cmt,CausalMal-TraceX,300,2,0.7199999690055847,0.21679483354091644,measured
+E3,cmt,CausalMal-TraceX,316,2,0.11069697141647339,0.07347029447555542,measured
+E3,cmt,CausalMal-TraceX,334,10,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,381,6,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,407,14,0.01666666753590107,0.03726780042052269,measured
+E3,cmt,CausalMal-TraceX,416,14,0.27866244316101074,0.08483030647039413,measured
+E3,cmt,CausalMal-TraceX,439,2,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,452,6,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,61,2,0.0,0.0,measured
+E3,cmt,CausalMal-TraceX,other,801,0.6549786329269409,0.02111588604748249,measured
+E3,VREx,V-REx (R2),108,3,0.0,0.0,measured
+E3,VREx,V-REx (R2),116,2,0.0,0.0,measured
+E3,VREx,V-REx (R2),126,8,0.0,0.0,measured
+E3,VREx,V-REx (R2),139,1,0.05523809790611267,0.07571279257535934,measured
+E3,VREx,V-REx (R2),181,103,0.0,0.0,measured
+E3,VREx,V-REx (R2),218,5,0.8451881408691406,0.11302187293767929,measured
+E3,VREx,V-REx (R2),247,3,0.0,0.0,measured
+E3,VREx,V-REx (R2),261,2,0.0,0.0,measured
+E3,VREx,V-REx (R2),30,49,0.013793103396892548,0.030842315405607224,measured
+E3,VREx,V-REx (R2),300,2,0.5041269659996033,0.15445676445960999,measured
+E3,VREx,V-REx (R2),316,2,0.1627272665500641,0.1599457561969757,measured
+E3,VREx,V-REx (R2),334,10,0.0,0.0,measured
+E3,VREx,V-REx (R2),381,6,0.0,0.0,measured
+E3,VREx,V-REx (R2),407,14,0.0,0.0,measured
+E3,VREx,V-REx (R2),416,14,0.25491756200790405,0.04959304630756378,measured
+E3,VREx,V-REx (R2),439,2,0.0,0.0,measured
+E3,VREx,V-REx (R2),452,6,0.0,0.0,measured
+E3,VREx,V-REx (R2),61,2,0.0,0.0,measured
+E3,VREx,V-REx (R2),other,801,0.7098162770271301,0.040956299751996994,measured

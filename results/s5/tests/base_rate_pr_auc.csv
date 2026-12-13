@@ -1,0 +1,67 @@
+modality,target,base_rate,model,label,pr_auc,lo,hi,streams,n_techniques,source,n_pos
+E1,technique vs rest (macro over techniques),0.01,LightGBM,LightGBM (R0),0.06509170156745628,0.052407234149964385,0.0811897933455807,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,LogReg,Logistic regression (R0),0.055702312519753786,0.051907140421861495,0.062458948133721943,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,MLP,MLP (R0),0.036531972984846686,0.03275586094723654,0.04060063118591893,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,NOTEARS-MB,NOTEARS Markov blanket (R2),0.029593067992802553,0.029593067992802546,0.029593067992802546,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,TorchMLP,"Torch MLP (R0, IG host)",0.08730196598911809,0.08081278628301036,0.09569589632488688,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,VREx,V-REx (R2),0.08161221165296943,0.07212864902205095,0.09113550951644898,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,XGBoost,XGBoost (R0),0.06410184241949711,0.05030475496566972,0.07699651162576666,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,cmt,CausalMal-TraceX,0.050795016339821475,0.04299686678533184,0.061561939316610886,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.06160371619063848,0.04582750881020393,0.0780392537997154,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.06207137777527098,0.04914634885576422,0.08182495109688584,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.01,deep0,Transformer (R0),0.05677708001589481,0.04335576830931692,0.06773831573969769,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,LightGBM,LightGBM (R0),0.07827222602347304,0.07676326236263999,0.07970897699945716,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,LogReg,Logistic regression (R0),0.06943250645136094,0.06844235466746915,0.07047616803848344,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,MLP,MLP (R0),0.04829790820916228,0.047711617657478694,0.04877468609971767,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,NOTEARS-MB,NOTEARS Markov blanket (R2),0.04036948362203396,0.04036948362203396,0.04036948362203396,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,TorchMLP,"Torch MLP (R0, IG host)",0.1016982954379336,0.1005456855330498,0.1029384619859759,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,VREx,V-REx (R2),0.09630370756438149,0.09524303014601768,0.09753137973551258,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,XGBoost,XGBoost (R0),0.0778566866311334,0.07645577250027953,0.07909839991510162,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,cmt,CausalMal-TraceX,0.06500613033444695,0.06440837753120125,0.06566283792320227,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.07726645187852557,0.07590171865038957,0.07831939070644812,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.07841399366559414,0.07699623085278672,0.0796462816026169,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.05,deep0,Transformer (R0),0.07078551000459042,0.0694878484349039,0.07159137965515686,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,LightGBM,LightGBM (R0),0.0796948223734085,0.07969482237340852,0.07969482237340852,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,LogReg,Logistic regression (R0),0.07061289689819902,0.07061289689819904,0.07061289689819904,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,MLP,MLP (R0),0.04930132862463581,0.04930132862463582,0.04930132862463582,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,NOTEARS-MB,NOTEARS Markov blanket (R2),0.041374617478931744,0.04137461747893173,0.04137461747893173,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,TorchMLP,"Torch MLP (R0, IG host)",0.10303070012586193,0.10303070012586193,0.10303070012586193,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,VREx,V-REx (R2),0.09763918080249018,0.09763918080249019,0.09763918080249019,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,XGBoost,XGBoost (R0),0.07930114910175397,0.07930114910175398,0.07930114910175398,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,cmt,CausalMal-TraceX,0.06628072716443015,0.06628072716443016,0.06628072716443016,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.0785918611147455,0.07859186111474549,0.07859186111474549,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.07986605004683697,0.07986605004683699,0.07986605004683699,20,23.0,measured,
+E1,technique vs rest (macro over techniques),0.1,deep0,Transformer (R0),0.07212445238465588,0.0721244523846559,0.0721244523846559,20,23.0,measured,
+E2,malicious vs benign,0.01,LightGBM,LightGBM (R0),0.9931673338653472,0.9685087649275326,0.9979068398524732,20,,measured,210.0
+E2,malicious vs benign,0.01,LogReg,Logistic regression (R0),0.9956989316167381,0.9866806295483497,0.9990087464844994,20,,measured,210.0
+E2,malicious vs benign,0.01,MLP,MLP (R0),0.981596744847825,0.9647210295115902,0.9919815957029403,20,,measured,210.0
+E2,malicious vs benign,0.01,NOTEARS-MB,NOTEARS Markov blanket (R2),0.9874516332988114,0.9606417769235136,0.9976286294378288,20,,measured,210.0
+E2,malicious vs benign,0.01,TorchMLP,"Torch MLP (R0, IG host)",0.9828650732825966,0.9696301357712834,0.9930774952352281,20,,measured,210.0
+E2,malicious vs benign,0.01,VREx,V-REx (R2),0.9759923195564619,0.9560045124934091,0.9864563955060662,20,,measured,210.0
+E2,malicious vs benign,0.01,XGBoost,XGBoost (R0),0.9949814297461763,0.9733062810795173,0.9992514897354712,20,,measured,210.0
+E2,malicious vs benign,0.01,cmt,CausalMal-TraceX,0.9724304124370903,0.9527918903607484,0.9839827261779688,20,,measured,210.0
+E2,malicious vs benign,0.01,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.9742429458508376,0.953659426638826,0.9862168834506915,20,,measured,210.0
+E2,malicious vs benign,0.01,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.975083738360525,0.9585970578994165,0.9882660747288635,20,,measured,210.0
+E2,malicious vs benign,0.01,deep0,MLP head (R0),0.9751598742691158,0.9555949396910587,0.9885096784064231,20,,measured,210.0
+E2,malicious vs benign,0.05,LightGBM,LightGBM (R0),0.998361527758872,0.9943354812358697,0.9994597866252295,20,,measured,1094.0
+E2,malicious vs benign,0.05,LogReg,Logistic regression (R0),0.9992462485152251,0.9981039297570897,0.9997722197485358,20,,measured,1094.0
+E2,malicious vs benign,0.05,MLP,MLP (R0),0.9919586879115596,0.9836898631244725,0.9965416753057655,20,,measured,1094.0
+E2,malicious vs benign,0.05,NOTEARS-MB,NOTEARS Markov blanket (R2),0.9942241683948702,0.9885122136687526,0.9974942005741789,20,,measured,1094.0
+E2,malicious vs benign,0.05,TorchMLP,"Torch MLP (R0, IG host)",0.9940968934254107,0.988569069356828,0.9975104597527087,20,,measured,1094.0
+E2,malicious vs benign,0.05,VREx,V-REx (R2),0.9953876105006251,0.9918614065565542,0.9968783839686365,20,,measured,1094.0
+E2,malicious vs benign,0.05,XGBoost,XGBoost (R0),0.9987810954191777,0.9953259806939586,0.9997725014402818,20,,measured,1094.0
+E2,malicious vs benign,0.05,cmt,CausalMal-TraceX,0.9947090444155192,0.9910141239353297,0.9963561887884037,20,,measured,1094.0
+E2,malicious vs benign,0.05,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.9948952123731911,0.9910336874114162,0.9965366222471641,20,,measured,1094.0
+E2,malicious vs benign,0.05,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.9920900760004899,0.9857190312563339,0.996096167703646,20,,measured,1094.0
+E2,malicious vs benign,0.05,deep0,MLP head (R0),0.992271264783794,0.9848467568193282,0.9966536134631458,20,,measured,1094.0
+E2,malicious vs benign,0.1,LightGBM,LightGBM (R0),0.9993795945040392,0.9985627186170014,0.9997484062829446,20,,measured,2309.0
+E2,malicious vs benign,0.1,LogReg,Logistic regression (R0),0.9996872839777748,0.9994140217950976,0.9998510729823049,20,,measured,2309.0
+E2,malicious vs benign,0.1,MLP,MLP (R0),0.9952545552240253,0.9922171762348342,0.9975473285073303,20,,measured,2309.0
+E2,malicious vs benign,0.1,NOTEARS-MB,NOTEARS Markov blanket (R2),0.9957725674427352,0.992478794915178,0.9989471998101446,20,,measured,2309.0
+E2,malicious vs benign,0.1,TorchMLP,"Torch MLP (R0, IG host)",0.9970519915157416,0.9954073075344594,0.9984683661429612,20,,measured,2309.0
+E2,malicious vs benign,0.1,VREx,V-REx (R2),0.9979004906070468,0.9970002637100103,0.9984117242340707,20,,measured,2309.0
+E2,malicious vs benign,0.1,XGBoost,XGBoost (R0),0.9995993142104233,0.998988892708816,0.9998750585453825,20,,measured,2309.0
+E2,malicious vs benign,0.1,cmt,CausalMal-TraceX,0.9975451752681347,0.9965379530297546,0.9981621823743051,20,,measured,2309.0
+E2,malicious vs benign,0.1,cmt_nocf,"CausalMal-TraceX, lambda_cf = 0",0.9976073832367546,0.9964853520765982,0.9982338804662189,20,,measured,2309.0
+E2,malicious vs benign,0.1,cmt_noinv,"CausalMal-TraceX, lambda_inv = 0",0.9958920768160933,0.9938498274543551,0.9974736959210087,20,,measured,2309.0
+E2,malicious vs benign,0.1,deep0,MLP head (R0),0.9959978807123497,0.9939241988225991,0.9977671717380078,20,,measured,2309.0

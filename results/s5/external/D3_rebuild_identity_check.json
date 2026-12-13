@@ -1,0 +1,10 @@
+{
+ "records": 97,
+ "same_ids_and_order": true,
+ "max_abs_diff": 0.0,
+ "records_identical": 97,
+ "cross_source_records": 78,
+ "sets": 106,
+ "events_cross_source": 693570,
+ "seconds": 227.61122846603394
+}

@@ -1,0 +1,27 @@
+# CausalMal-TraceX — pinned environment (S0 versions + S4 and S5 additions), Python 3.13.18, CPU only.
+# Author: Rijvan Beg <rijvan.beg@gmail.com>; Code: https://github.com/rijvan123/causalmal-tracex; Licence: MIT
+#
+# PyTorch CPU wheel index (preferred):  pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+# In the S4 and S5 workspaces download-r2.pytorch.org was refused by the proxy (403), so torch 2.15.0 came from PyPI
+# (CUDA build, run on CPU only); results do not depend on the build. Full freeze: logs/pip_freeze_full.txt.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+shap==0.54.1
+torch==2.15.0
+captum==0.9.0
+dice-ml==0.12
+matplotlib==3.11.2
+sympy==1.14.0
+lxml==6.2.1
+pyarrow==26.0.1
+PyYAML==6.0.3
+python-docx==1.2.0
+cryptography==51.0.1
+tqdm==4.70.1
+# S5 additions: EVTX parsing for the O2 external check (EVTX-ATTACK-SAMPLES, analysed in place, never redistributed)
+python-evtx==0.8.1
+hexdump==3.3

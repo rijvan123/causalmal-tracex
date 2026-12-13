@@ -1,0 +1,469 @@
+{
+ "modality": "E1",
+ "subset_size": 39,
+ "full_size": 778,
+ "subset_by_split": {
+  "fit": 17,
+  "validation": 2,
+  "calibration": 4,
+  "test": 16
+ },
+ "label": "dry run (5% subset), not a result",
+ "R0": {
+  "LightGBM": {
+   "fit_s": 0.011,
+   "macro_f1_dry": 0.0
+  },
+  "XGBoost": {
+   "fit_s": 0.048,
+   "macro_f1_dry": 0.13333333333333333
+  },
+  "LogReg": {
+   "fit_s": 0.006,
+   "macro_f1_dry": 0.04
+  },
+  "MLP": {
+   "fit_s": 0.03,
+   "macro_f1_dry": 0.03636363636363636
+  },
+  "Transformer": {
+   "fit_s": 1.249,
+   "macro_f1_dry": 0.023529411764705882
+  }
+ },
+ "R0_seconds": 1.3808720111846924,
+ "R1": {
+  "label": "T1685",
+  "TreeSHAP": [
+   [
+    "logging_sensor_control",
+    "logon_privilege",
+    "process_execution"
+   ],
+   [
+    "logging_sensor_control",
+    "logon_privilege",
+    "process_execution"
+   ],
+   [
+    "logging_sensor_control",
+    "logon_privilege",
+    "process_execution"
+   ]
+  ],
+  "IntegratedGradients": [
+   [
+    "process_execution",
+    "registry",
+    "file"
+   ],
+   [
+    "script_command",
+    "network",
+    "process_execution"
+   ],
+   [
+    "process_execution",
+    "script_command",
+    "file"
+   ]
+  ],
+  "DiCE": [
+   [
+    "script_command",
+    "network",
+    "other"
+   ],
+   [
+    "network",
+    "script_command",
+    "process_execution"
+   ]
+  ],
+  "DiCE_seconds": 1.523313283920288
+ },
+ "R1_seconds": 1.554276943206787,
+ "R2": {
+  "VREx_fit_s": 0.05785775184631348,
+  "NOTEARS_nodes": 13,
+  "NOTEARS_s": 0.5737056732177734,
+  "markov_blanket": [],
+  "TARNet_group": "logging_sensor_control",
+  "TARNet_ATE_dry": 0.19042165577411652,
+  "TARNet_s": 0.15472626686096191
+ },
+ "R2_seconds": 0.7886795997619629,
+ "CMT": {
+  "params": 270696,
+  "params_M": 0.270696,
+  "epochs": 3,
+  "history": [
+   {
+    "epoch": 0,
+    "loss": 35.803508534150964,
+    "h": 6.604606628417969,
+    "seconds": 6.6396636962890625
+   },
+   {
+    "epoch": 1,
+    "loss": 68.63185321583467,
+    "h": 5.460243225097656,
+    "seconds": 4.7055346965789795
+   },
+   {
+    "epoch": 2,
+    "loss": 142.68374319637522,
+    "h": 4.50994873046875,
+    "seconds": 4.025748014450073
+   }
+  ],
+  "epoch_s": 5.123648802439372,
+  "fit_s": 15.764354705810547,
+  "temperature": 1.4563659151116708,
+  "macro_f1_dry": 0.0696969696969697,
+  "edges_kept": 5853,
+  "graph_levels": 50,
+  "tian_pearl": {
+   "T1685|logging_sensor_control": {
+    "P_y": 0.75,
+    "P_y_cprime": 0.75,
+    "P_y_c": 0.75,
+    "P_c_y": 0.0,
+    "P_cprime_yprime": 0.25,
+    "pn_lb": 0.0,
+    "pn_ub": 1.0,
+    "ps_lb": 0.0,
+    "ps_ub": 1.0,
+    "monotonicity_violation": 0.0
+   },
+   "seconds": 0.23579192161560059
+  },
+  "wrong_calibration_attributions": {
+   "candidates": 41,
+   "scored": 24,
+   "seconds": 942.2804179191589
+  },
+  "verifications": [
+   {
+    "record": 464,
+    "attribution": "T1003",
+    "p": 0.7089993357658386,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "outcome": "abstain"
+   },
+   {
+    "record": 491,
+    "attribution": "T1685",
+    "p": 0.6675710678100586,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "outcome": "abstain"
+   },
+   {
+    "record": 496,
+    "attribution": "T1036",
+    "p": 0.6742832660675049,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "outcome": "abstain"
+   }
+  ],
+  "gated_s_per_attribution": 0.11026803652445476,
+  "verify_s_per_attribution_K10": 38.76331877708435,
+  "forced_verifications_K10": [
+   {
+    "record": 464,
+    "attribution": "T1003",
+    "p": 0.7089993357658386,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "cited_groups": [
+     "process_execution",
+     "module_driver_load",
+     "process_access_injection"
+    ],
+    "scores": {
+     "process_execution": {
+      "IE": 0.13184279203414917,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "module_driver_load": {
+      "IE": 0.045234501361846924,
+      "PN": 0.0,
+      "PS": 0.6,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "process_access_injection": {
+      "IE": 0.020008742809295654,
+      "PN": 0.0,
+      "PS": 0.9,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.13184279203414917,
+    "p_v": 0.72,
+    "outcome": "abstain (score computed)",
+    "seconds": 41.50759959220886
+   },
+   {
+    "record": 491,
+    "attribution": "T1685",
+    "p": 0.6675710678100586,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "cited_groups": [
+     "process_execution",
+     "script_command",
+     "process_access_injection"
+    ],
+    "scores": {
+     "process_execution": {
+      "IE": 0.056006789207458496,
+      "PN": 0.0,
+      "PS": 0.6,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "script_command": {
+      "IE": 0.04445868730545044,
+      "PN": 0.19999999999999996,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.19999999999999996
+     },
+     "process_access_injection": {
+      "IE": 0.03929227590560913,
+      "PN": 0.0,
+      "PS": 0.5,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.19999999999999996,
+    "IE_best": 0.04445868730545044,
+    "p_v": 0.52,
+    "outcome": "abstain (score computed)",
+    "seconds": 38.453284740448
+   },
+   {
+    "record": 496,
+    "attribution": "T1036",
+    "p": 0.6742832660675049,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "cited_groups": [
+     "script_command",
+     "process_execution",
+     "logon_privilege"
+    ],
+    "scores": {
+     "script_command": {
+      "IE": 0.1196596622467041,
+      "PN": 0.0,
+      "PS": 0.9,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "process_execution": {
+      "IE": 0.03939807415008545,
+      "PN": 0.0,
+      "PS": 0.5,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "logon_privilege": {
+      "IE": 0.02554905414581299,
+      "PN": 0.0,
+      "PS": 0.6,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.1196596622467041,
+    "p_v": 0.72,
+    "outcome": "abstain (score computed)",
+    "seconds": 36.31360864639282
+   }
+  ],
+  "verify_s_per_attribution_K20": 53.18078168233236,
+  "forced_verifications_K20": [
+   {
+    "record": 464,
+    "attribution": "T1003",
+    "p": 0.7089993357658386,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "cited_groups": [
+     "process_execution",
+     "module_driver_load",
+     "process_access_injection"
+    ],
+    "scores": {
+     "process_execution": {
+      "IE": 0.13784170150756836,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "module_driver_load": {
+      "IE": 0.03452765941619873,
+      "PN": 0.0,
+      "PS": 0.5714285714285714,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "process_access_injection": {
+      "IE": 0.021249711513519287,
+      "PN": 0.0,
+      "PS": 0.8571428571428571,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.13784170150756836,
+    "p_v": 0.72,
+    "outcome": "abstain (score computed)",
+    "seconds": 55.736586570739746
+   },
+   {
+    "record": 491,
+    "attribution": "T1685",
+    "p": 0.6675710678100586,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "cited_groups": [
+     "process_execution",
+     "process_access_injection",
+     "script_command"
+    ],
+    "scores": {
+     "process_execution": {
+      "IE": 0.05500221252441406,
+      "PN": 0.0,
+      "PS": 0.5,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "process_access_injection": {
+      "IE": 0.044297873973846436,
+      "PN": 0.0,
+      "PS": 0.5,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "script_command": {
+      "IE": 0.03444862365722656,
+      "PN": 0.1428571428571429,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.1428571428571429
+     }
+    },
+    "s_a": 0.1428571428571429,
+    "IE_best": 0.03444862365722656,
+    "p_v": 0.64,
+    "outcome": "abstain (score computed)",
+    "seconds": 53.35719656944275
+   },
+   {
+    "record": 496,
+    "attribution": "T1036",
+    "p": 0.6742832660675049,
+    "p_ood": 1.0,
+    "conformal_set": [
+     0,
+     1
+    ],
+    "gate": "abstain",
+    "cited_groups": [
+     "script_command",
+     "process_execution",
+     "logon_privilege"
+    ],
+    "scores": {
+     "script_command": {
+      "IE": 0.1233745813369751,
+      "PN": 0.0,
+      "PS": 0.8571428571428571,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "process_execution": {
+      "IE": 0.03722190856933594,
+      "PN": 0.0,
+      "PS": 0.5714285714285714,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "logon_privilege": {
+      "IE": 0.02054804563522339,
+      "PN": 0.0,
+      "PS": 0.5,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.1233745813369751,
+    "p_v": 0.72,
+    "outcome": "abstain (score computed)",
+    "seconds": 50.43872117996216
+   }
+  ]
+ },
+ "CMT_seconds": 1235.0643548965454,
+ "timing_vs_s0": {
+  "s0_shape": "40,000 x 256",
+  "s0_epoch_s": 1.34,
+  "s0_params_M": 1.1,
+  "cmt_params_M": 0.270696,
+  "subset_fit_records": 17,
+  "subset_epoch_s": 5.123648802439372,
+  "full_fit_records": 323,
+  "projected_full_epoch_s": 97.34932724634807,
+  "ratio_to_s0_per_record": 8996.749433607325
+ },
+ "total_s": 1238.82883477211
+}

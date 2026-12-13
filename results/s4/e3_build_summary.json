@@ -1,0 +1,37 @@
+{
+ "records_raw": 3095,
+ "duplicate_vectors_dropped": 3,
+ "conflicting_duplicates": 0,
+ "records": 3092,
+ "families": 454,
+ "split_counts": {
+  "fit": 1439,
+  "test": 1035,
+  "calibration": 413,
+  "validation": 205
+ },
+ "split_time_ranges": {
+  "calibration": [
+   "2017-11",
+   "2020-07"
+  ],
+  "fit": [
+   "2009-03",
+   "2021-05"
+  ],
+  "test": [
+   "2019-01",
+   "2021-04"
+  ],
+  "validation": [
+   "2017-06",
+   "2020-10"
+  ]
+ },
+ "head_families_ge9_training": 72,
+ "records_in_head_families": 1519,
+ "test_records_unseen_family": 600,
+ "test_records": 1035,
+ "calibration_strata_ge9": 11,
+ "report_groups": 556
+}

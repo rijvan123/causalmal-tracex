@@ -1,0 +1,203 @@
+{
+ "incident": "E1-0747",
+ "replay": {
+  "events_destroyed": 16946,
+  "incident": "E1-0747",
+  "replay": "log clearing (T1685.005)",
+  "source": "S4 replay (d1_replay_records.csv)"
+ },
+ "dataset_record_equals_X0": true,
+ "windows": [
+  240,
+  240
+ ],
+ "n_attributions": 0,
+ "record_nll": [
+  737091.75,
+  1240556.25
+ ],
+ "attributions": [
+  {
+   "record": "X0 complete record",
+   "technique": "T1110",
+   "kind": "diagnostic: top-ranked technique below its threshold (not reported)",
+   "record_nll": 737091.75,
+   "p_a": 0.15784159302711487,
+   "threshold": 0.5,
+   "gate": "abstain",
+   "p_ood": 1.0,
+   "conformal_set": "0;1",
+   "cited": "process_execution;logon_privilege;file",
+   "g_best": "logon_privilege",
+   "s_a": 0.38095238095238093,
+   "IE_best": 0.07603994011878967,
+   "PN": 1.0,
+   "PS": 0.38095238095238093,
+   "Inv": 0.4,
+   "PN_raw": 1.0,
+   "PS_raw": 0.0,
+   "bounds_used": true,
+   "p_v_gate": NaN,
+   "p_v_off": NaN,
+   "verified": false,
+   "outcome": "abstain (diagnostic)",
+   "IE_all": "{\"logging_sensor_control\": 0.0181, \"logon_privilege\": 0.076, \"process_execution\": 0.1021, \"other\": -0.0288, \"network\": -0.0326, \"service_task\": -0.0032, \"file\": 0.039, \"module_driver_load\": -0.0028, \"process_access_injection\": -0.0006, \"registry\": 0.0036, \"wmi_pipes\": 0.0011, \"script_command\": -0.375}",
+   "block_IE:process_execution": "[0.0006, 0.0442, -0.0115, -0.0109, -0.0114, -0.0128, -0.0119, -0.0047, -0.0019, -0.0123, -0.0085, -0.003]",
+   "block_IE:logon_privilege": "[0.0015, -0.0846, -0.0056, -0.0064, -0.0054, -0.0075, -0.008, -0.0009, -0.004, -0.0066, -0.0065, 0.0026]",
+   "block_IE:file": "[-0.0013, 0.0449, -0.0012, -0.0009, -0.0006, -0.0011, -0.001, 0.006, -0.0001, -0.001, 0.0007, -0.0008]"
+  },
+  {
+   "record": "X1 after replayed clearing",
+   "technique": "T1059",
+   "kind": "diagnostic: top-ranked technique below its threshold (not reported)",
+   "record_nll": 1240556.25,
+   "p_a": 0.04293038696050644,
+   "threshold": 0.49999999999999994,
+   "gate": "abstain",
+   "p_ood": 1.0,
+   "conformal_set": "0;1",
+   "cited": "process_execution;process_access_injection;logon_privilege",
+   "g_best": "process_execution",
+   "s_a": 0.0,
+   "IE_best": 0.00817033275961876,
+   "PN": 1.0,
+   "PS": 0.0,
+   "Inv": 0.0,
+   "PN_raw": 1.0,
+   "PS_raw": 0.0,
+   "bounds_used": false,
+   "p_v_gate": NaN,
+   "p_v_off": NaN,
+   "verified": false,
+   "outcome": "abstain (diagnostic)",
+   "IE_all": "{\"logging_sensor_control\": -0.0001, \"logon_privilege\": 0.0023, \"process_execution\": 0.0082, \"other\": -0.0004, \"network\": -0.0008, \"service_task\": 0.0, \"file\": 0.0014, \"module_driver_load\": 0.0005, \"process_access_injection\": 0.0032, \"registry\": -0.0005, \"wmi_pipes\": -0.0002, \"script_command\": -0.0006}",
+   "block_IE:process_execution": "[0.0007, 0.0046, -0.0004, -0.0004, -0.0004, -0.0004, -0.0004, 0.0001, -0.0002, -0.0004, -0.0003, -0.0004]",
+   "block_IE:process_access_injection": "[0.0001, 0.0, 0.0003, 0.0003, 0.0003, 0.0004, 0.0004, 0.0002, 0.0003, 0.0003, 0.0003, 0.0004]",
+   "block_IE:logon_privilege": "[-0.0001, 0.0002, 0.0004, 0.0004, 0.0003, 0.0004, 0.0004, 0.0003, 0.0002, 0.0005, 0.0004, 0.0003]"
+  }
+ ],
+ "top5": [
+  {
+   "record": "X0",
+   "top5": [
+    [
+     "T1110",
+     0.15784159302711487,
+     0.5
+    ],
+    [
+     "T1059",
+     0.07445251941680908,
+     0.49999999999999994
+    ],
+    [
+     "T1098",
+     0.05304541438817978,
+     0.5
+    ],
+    [
+     "T1218",
+     0.04199804365634918,
+     0.49999999999999994
+    ],
+    [
+     "T1558",
+     0.036964982748031616,
+     0.49999999999999994
+    ]
+   ]
+  },
+  {
+   "record": "X1",
+   "top5": [
+    [
+     "T1059",
+     0.04293038696050644,
+     0.49999999999999994
+    ],
+    [
+     "T1218",
+     0.02211511880159378,
+     0.49999999999999994
+    ],
+    [
+     "T1547",
+     0.019879937171936035,
+     0.5
+    ],
+    [
+     "T1003",
+     0.018380815163254738,
+     0.5
+    ],
+    [
+     "T1558",
+     0.016683639958500862,
+     0.49999999999999994
+    ]
+   ]
+  }
+ ],
+ "report_level_items": {
+  "E2": {
+   "record": 54021,
+   "label": "Refroso",
+   "p_a": 0.126586765050888,
+   "correct": false,
+   "period": 2020.0,
+   "abstain": true,
+   "set": "0;1;2;3;4;5;7;8;9;10;11;14",
+   "s_a": 0.2370370370370369,
+   "g_best": "handles",
+   "cited": "handles;psxview;modules",
+   "PN": 1.0,
+   "PS": 0.2370370370370369,
+   "Inv": 0.9,
+   "IE_best": 0.1111763268709182,
+   "p_v_gate": NaN,
+   "verified_gate": false,
+   "p_v_off": 0.2034689793195463,
+   "verified_off": false,
+   "record_id": "E2-54021",
+   "true_label": "Ako",
+   "true_category": "ransomware",
+   "feature_sha256": "26a4ef67887b661c81ac210ff3005680fccd3b90646856e845b2e4afb4f1eb12"
+  },
+  "E3": {
+   "record": 361,
+   "label": "87",
+   "p_a": 0.116937056183815,
+   "correct": false,
+   "period": "2020H2",
+   "abstain": true,
+   "set": "1;2;4;5;6;7;8;9;10;11",
+   "s_a": 0.0259740259740259,
+   "g_best": "imports",
+   "cited": "imports;byte_histogram;data_directories",
+   "PN": 1.0,
+   "PS": 0.0259740259740259,
+   "Inv": 0.9,
+   "IE_best": 0.051397867500782,
+   "p_v_gate": NaN,
+   "verified_gate": false,
+   "p_v_off": 0.8784722222222222,
+   "verified_off": false,
+   "record_id": "E3-0361",
+   "true_label": "other",
+   "feature_sha256": "a190a76661b66a234a12ba4bcfc67d69557f9b426e1e001f1f8d6ce2e3755dff"
+  }
+ },
+ "note": "E2 and E3 items come from separate datasets; shown at report level only, no link claimed.",
+ "ledger": {
+  "n_entries": 11,
+  "merkle_root": "428b5ba843c550f108fa53ca9dcfcd61e11a705bc90aca7d493653a931bfaf05",
+  "verification_problems": [],
+  "relabel_tamper_detected": true,
+  "relabel_tamper_problems": [
+   "chain break at entry 1",
+   "chain break at entry 2",
+   "chain break at entry 3"
+  ]
+ },
+ "seconds": 15.096201419830322
+}

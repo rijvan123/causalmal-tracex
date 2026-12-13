@@ -1,0 +1,37 @@
+# Project : CausalMal-TraceX: Causal Counterfactual Deep Learning for Attribution and Verification of Malware Activities
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/causalmal-tracex
+# Archive : https://doi.org/10.5281/zenodo.25144969
+# Licence : MIT - Copyright (c) 2026 Rijvan Beg
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causalmal-tracex"
+version = "1.0.0"
+description = "CausalMal-TraceX: Causal Counterfactual Deep Learning for Attribution and Verification of Malware Activities"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Rijvan Beg", email = "rijvan.beg@gmail.com"}]
+maintainers = [{name = "Rijvan Beg", email = "rijvan.beg@gmail.com"}]
+keywords = ["malware attribution", "causal inference", "counterfactual", "digital forensics", "MITRE ATT&CK"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Security"]
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "torch", "cryptography", "lxml", "pyarrow", "PyYAML"]
+
+[project.optional-dependencies]
+baselines = ["lightgbm", "xgboost", "shap", "captum", "dice-ml"]
+figures = ["matplotlib", "pypdf", "Pillow"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/rijvan123/causalmal-tracex"
+Archive = "https://doi.org/10.5281/zenodo.25144969"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

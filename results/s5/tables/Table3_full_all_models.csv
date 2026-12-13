@@ -1,0 +1,47 @@
+Modality,Model (tier),Macro-F1 [95% CI],P vs best baseline,Causal-attribution precision@1 [95% CI],CF validity,PN; PS,Verified with gate: n of attributions (precision),FVR without gate [95% CI] (n),"Coverage at alpha = 0.10, mean (range over seeds)",Seeds
+E1,CausalMal-TraceX,"0.012 [0.007, 0.020]",0.024,"0.243 [0.215, 0.270]",0.59,0.43; 0.27,3 of 754 (0.00),"1.00 [0.89, 1.00] (n = 33)",0.907 (0.893–0.922),5
+E1,Ablation: lambda_inv = 0,"0.022 [0.008, 0.040]",0.067,–,0.51,0.55; 0.19,1 of 315 (0.00),"1.00 [0.29, 1.00] (n = 3)",0.896 (0.878–0.915),3
+E1,Ablation: lambda_cf = 0,"0.045 [0.011, 0.071]",0.510,–,0.63,0.42; 0.19,0 of 213,– (none verified),0.897 (0.872–0.911),3
+E1,Ablation: empty graph,as CausalMal-TraceX (same head),–,"0.231 [0.204, 0.258]",0.65,0.21; 0.25,1 of 210 (0.00),"1.00 [0.48, 1.00] (n = 5)",as CausalMal-TraceX,5
+E1,Ablation: full graph,as CausalMal-TraceX (same head),–,"0.254 [0.224, 0.283]",0.78,0.42; 0.56,5 of 210 (0.00),"1.00 [0.69, 1.00] (n = 10)",as CausalMal-TraceX,5
+E1,Ablation: no lag edges,as CausalMal-TraceX (same head),–,–,0.77,0.52; 0.44,3 of 210 (0.00),"0.86 [0.42, 1.00] (n = 7)",as CausalMal-TraceX,5
+E1,R0: deep head without causal terms,"0.048 [0.007, 0.076]",0.538,–,–,–,–,–,0.901 (0.881–0.912),3
+E1,R0: LightGBM,"0.047 [0.007, 0.079]",0.527,–,–,–,–,–,0.905 (0.900–0.908),5
+E1,R0: XGBoost,"0.041 [0.007, 0.067]",0.368,–,–,–,–,–,0.903 (0.899–0.908),5
+E1,R0: logistic regression (best baseline),"0.066 [0.013, 0.120]",–,–,–,–,–,–,0.890 (0.890–0.890),5
+E1,R0: MLP,"0.037 [0.021, 0.052]",0.401,–,–,–,–,–,0.897 (0.853–0.953),5
+E1,R0: Torch MLP,"0.049 [0.010, 0.081]",0.288,–,–,–,–,–,0.895 (0.882–0.907),5
+E1,R2: V-REx,"0.057 [0.012, 0.091]",0.500,–,–,–,–,–,0.897 (0.890–0.906),5
+E1,R2: NOTEARS Markov blanket,"0.027 [0.004, 0.054]",0.092,–,–,–,–,–,0.995 (0.995–0.995),5
+E1,R1: TreeSHAP (on LightGBM),–,–,"0.223 [0.181, 0.269]",–,–,–,–,–,5
+E1,R1: Integrated Gradients (on Torch MLP),–,–,"0.288 [0.243, 0.334]",–,–,–,–,–,5
+E1,R1: DiCE (on MLP),–,–,"0.045 [0.016, 0.077]",–,–,–,–,–,2
+E1,R2: TARNet,–,–,"0.080 [0.060, 0.102]",–,–,–,–,–,5
+E1,Occlusion without the SCM,–,–,"0.231 [0.204, 0.258]",–,–,–,–,–,5
+E2,CausalMal-TraceX,"0.124 [0.117, 0.139]",0.502,–,0.91,0.82; 0.15,0 of 100722,"0.92 [0.91, 0.94] (n = 1574)",0.861 (0.845–0.880),5
+E2,Ablation: lambda_inv = 0,"0.084 [0.080, 0.095]",< 0.001 (bootstrap floor),–,0.91,0.79; 0.13,0 of 100031,"0.97 [0.96, 0.97] (n = 4765)",0.824 (0.818–0.833),5
+E2,Ablation: lambda_cf = 0,"0.122 [0.115, 0.136]",0.007,–,0.89,0.84; 0.13,0 of 100446,"0.88 [0.87, 0.89] (n = 4449)",0.869 (0.855–0.879),5
+E2,Ablation: empty graph,as CausalMal-TraceX (same head),–,–,0.88,0.82; 0.13,0 of 100722,"0.90 [0.89, 0.92] (n = 1319)",as CausalMal-TraceX,5
+E2,Ablation: full graph,as CausalMal-TraceX (same head),–,–,0.97,0.97; 0.54,0 of 100722,"0.99 [0.98, 0.99] (n = 3648)",as CausalMal-TraceX,5
+E2,Ablation: edges within plugin groups only,as CausalMal-TraceX (same head),–,–,0.87,0.83; 0.15,0 of 100722,"0.90 [0.89, 0.92] (n = 1358)",as CausalMal-TraceX,5
+E2,R0: deep head without causal terms,"0.106 [0.100, 0.119]",< 0.001 (bootstrap floor),–,–,–,–,–,0.827 (0.820–0.833),5
+E2,R0: LightGBM (best R0),"0.120 [0.113, 0.133]",0.116,–,–,–,–,–,0.906 (0.891–0.921),5
+E2,R0: XGBoost,"0.121 [0.114, 0.135]",0.298,–,–,–,–,–,0.889 (0.885–0.891),5
+E2,R0: logistic regression,"0.120 [0.113, 0.134]",0.011,–,–,–,–,–,0.851 (0.851–0.851),5
+E2,R0: MLP,"0.120 [0.113, 0.135]",0.025,–,–,–,–,–,0.880 (0.863–0.897),5
+E2,R0: Torch MLP,"0.112 [0.106, 0.126]",< 0.001 (bootstrap floor),–,–,–,–,–,0.840 (0.818–0.859),5
+E2,R2: V-REx (best baseline),"0.124 [0.117, 0.139]",–,–,–,–,–,–,0.855 (0.845–0.863),5
+E2,R2: NOTEARS Markov blanket,"0.066 [0.066, 0.071]",< 0.001 (bootstrap floor),–,–,–,–,–,0.883 (0.883–0.883),5
+E3,CausalMal-TraceX,"0.144 [0.068, 0.199]",0.647,–,0.73,0.70; 0.46,0 of 5175,"0.45 [0.40, 0.50] (n = 387)",0.902 (0.874–0.920),5
+E3,Ablation: lambda_inv = 0,"0.134 [0.068, 0.190]",0.978,–,0.74,0.73; 0.45,0 of 5175,"0.39 [0.35, 0.44] (n = 434)",0.905 (0.895–0.915),5
+E3,Ablation: lambda_cf = 0,"0.137 [0.063, 0.191]",0.895,–,0.73,0.69; 0.46,0 of 5175,"0.68 [0.61, 0.73] (n = 259)",0.902 (0.889–0.914),5
+E3,Ablation: empty graph,as CausalMal-TraceX (same head),–,–,0.71,0.67; 0.49,0 of 5175,"0.51 [0.45, 0.56] (n = 374)",as CausalMal-TraceX,5
+E3,Ablation: full graph,as CausalMal-TraceX (same head),–,–,0.75,0.69; 0.49,0 of 5175,"0.53 [0.47, 0.59] (n = 319)",as CausalMal-TraceX,5
+E3,R0: deep head without causal terms (best R0),"0.133 [0.064, 0.187]",0.762,–,–,–,–,–,0.899 (0.887–0.910),5
+E3,R0: LightGBM,"0.191 [0.072, 0.246]",0.261,–,–,–,–,–,0.918 (0.902–0.933),5
+E3,R0: XGBoost,"0.129 [0.053, 0.181]",0.738,–,–,–,–,–,0.914 (0.899–0.930),5
+E3,R0: logistic regression,"0.119 [0.057, 0.181]",0.301,–,–,–,–,–,0.912 (0.912–0.912),5
+E3,R0: MLP,"0.150 [0.064, 0.206]",0.395,–,–,–,–,–,0.936 (0.925–0.950),5
+E3,R0: Torch MLP,"0.120 [0.061, 0.169]",0.307,–,–,–,–,–,0.900 (0.837–0.928),5
+E3,R2: V-REx (best baseline),"0.134 [0.066, 0.195]",–,–,–,–,–,–,0.910 (0.880–0.926),5
+E3,R2: NOTEARS Markov blanket,"0.045 [0.043, 0.068]",0.020,–,–,–,–,–,0.773 (0.773–0.773),5

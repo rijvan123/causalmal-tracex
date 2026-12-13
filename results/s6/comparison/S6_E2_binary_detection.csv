@@ -1,0 +1,7 @@
+modality,set,model,metric,value,ci_lo,ci_hi,n_records,n_seeds,benign_share,source
+E2,Temporal test (all periods),cmt,binary_accuracy,0.9973385,0.996245214343071,0.9982056245207787,40954,5,0.507422924041748,measured
+E2,Temporal test (all periods),cmt,binary_f1_malicious,0.99729586,0.9961944013834,0.9981894850730896,40954,5,0.507422924041748,measured
+E2,Temporal test (all periods),VREx-DomainBed,binary_accuracy,0.9954583,0.9945044159889221,0.9962863385677337,40954,5,0.507422924041748,measured
+E2,Temporal test (all periods),VREx-DomainBed,binary_f1_malicious,0.99540776,0.9944381713867188,0.9962639838457108,40954,5,0.507422924041748,measured
+E2,Temporal test (all periods),NOTEARS-authors-MB,binary_accuracy,0.99558043,0.9941034197807312,0.9968344494700432,40954,1,0.507422924041748,measured
+E2,Temporal test (all periods),NOTEARS-authors-MB,binary_f1_malicious,0.99549985,0.9939906060695648,0.9967827066779137,40954,1,0.507422924041748,measured

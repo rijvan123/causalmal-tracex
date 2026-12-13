@@ -1,0 +1,17 @@
+{
+  "title": "CausalMal-TraceX: Causal Counterfactual Deep Learning for Attribution and Verification of Malware Activities",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "publication_date": "2026-12-13",
+  "description": "Source code, configuration, intervention generators, diagram sources, result files and the SHA-256 data-provenance manifest for the article 'CausalMal-TraceX: Causal Counterfactual Deep Learning for Attribution and Verification of Malware Activities'. Datasets are not redistributed; download scripts, commit hashes and LFS pointer hashes are provided. Counterfactual outputs are always labelled counterfactual. Author: Rijvan Beg, Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India (rijvan.beg@gmail.com).",
+  "creators": [
+    {"name": "Beg, Rijvan", "affiliation": "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"}
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": ["malware attribution", "causal inference", "counterfactual reasoning", "deep learning", "digital forensics", "MITRE ATT&CK"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/rijvan123/causalmal-tracex/tree/v1.0.0", "relation": "isSupplementTo", "scheme": "url"}
+  ],
+  "notes": "Contact: rijvan.beg@gmail.com. GitHub and Zenodo account: rijvan123."
+}

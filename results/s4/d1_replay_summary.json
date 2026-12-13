@@ -1,0 +1,17 @@
+{
+ "incidents_with_log_action_in_collected_channel": 7,
+ "eligible_log_replays": 5,
+ "eligible_log_replays_by_split": {
+  "test": 3,
+  "fit": 2
+ },
+ "eligible_file_deletion_replays": 131,
+ "eligible_file_deletion_by_split": {
+  "fit": 110,
+  "test": 17,
+  "validation": 2,
+  "calibration": 2
+ },
+ "events_destroyed_log_replays": 88977,
+ "events_destroyed_file_deletion": 13294
+}

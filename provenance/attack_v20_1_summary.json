@@ -1,0 +1,348 @@
+{
+  "collection": "Enterprise ATT&CK",
+  "version": "20.1",
+  "modified": "2026-11-05T15:11:27.678Z",
+  "source_sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5",
+  "active_total": 706,
+  "active_techniques": 227,
+  "active_subtechniques": 479,
+  "revoked_total": 149,
+  "deprecated_total": 12,
+  "tactics": {
+    "TA0001": "Initial Access",
+    "TA0002": "Execution",
+    "TA0003": "Persistence",
+    "TA0004": "Privilege Escalation",
+    "TA0005": "Stealth",
+    "TA0006": "Credential Access",
+    "TA0007": "Discovery",
+    "TA0008": "Lateral Movement",
+    "TA0009": "Collection",
+    "TA0010": "Exfiltration",
+    "TA0011": "Command and Control",
+    "TA0040": "Impact",
+    "TA0042": "Resource Development",
+    "TA0043": "Reconnaissance",
+    "TA0112": "Defense Impairment"
+  },
+  "active_per_tactic": {
+    "TA0001 Initial Access": 22,
+    "TA0002 Execution": 66,
+    "TA0003 Persistence": 113,
+    "TA0004 Privilege Escalation": 96,
+    "TA0005 Stealth": 151,
+    "TA0006 Credential Access": 68,
+    "TA0007 Discovery": 49,
+    "TA0008 Lateral Movement": 23,
+    "TA0009 Collection": 41,
+    "TA0010 Exfiltration": 20,
+    "TA0011 Command and Control": 45,
+    "TA0040 Impact": 33,
+    "TA0042 Resource Development": 51,
+    "TA0043 Reconnaissance": 46,
+    "TA0112 Defense Impairment": 57
+  },
+  "spot_checks": {
+    "T1070.001": {
+      "input_status": "revoked",
+      "current_id": "T1685.005",
+      "current_name": "Clear Windows Event Logs",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1685.005"
+    },
+    "T1562": {
+      "input_status": "revoked",
+      "current_id": "T1685",
+      "current_name": "Disable or Modify Tools",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1685"
+    },
+    "T1562.001": {
+      "input_status": "revoked",
+      "current_id": "T1685",
+      "current_name": "Disable or Modify Tools",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1685"
+    },
+    "T1562.002": {
+      "input_status": "revoked",
+      "current_id": "T1685.001",
+      "current_name": "Disable or Modify Windows Event Log",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1685.001"
+    },
+    "T1562.003": {
+      "input_status": "revoked",
+      "current_id": "T1690",
+      "current_name": "Prevent Command History Logging",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1690"
+    },
+    "T1562.006": {
+      "input_status": "revoked",
+      "current_id": "T1685",
+      "current_name": "Disable or Modify Tools",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1685"
+    },
+    "T1562.004": {
+      "input_status": "revoked",
+      "current_id": "T1686",
+      "current_name": "Disable or Modify System Firewall",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1686"
+    },
+    "T1562.008": {
+      "input_status": "revoked",
+      "current_id": "T1685.002",
+      "current_name": "Disable or Modify Cloud Log",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1685.002"
+    },
+    "T1562.009": {
+      "input_status": "revoked",
+      "current_id": "T1688",
+      "current_name": "Safe Mode Boot",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1688"
+    },
+    "T1562.010": {
+      "input_status": "revoked",
+      "current_id": "T1689",
+      "current_name": "Downgrade Attack",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1689"
+    },
+    "T1562.011": {
+      "input_status": "revoked",
+      "current_id": "T1685.003",
+      "current_name": "Modify or Spoof Tool UI",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1685.003"
+    },
+    "T1562.012": {
+      "input_status": "revoked",
+      "current_id": "T1685.004",
+      "current_name": "Disable or Modify Linux Audit System Log",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": "revoked-by T1685.004"
+    },
+    "T1070": {
+      "input_status": "active",
+      "current_id": "T1070",
+      "current_name": "Indicator Removal",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1070.004": {
+      "input_status": "active",
+      "current_id": "T1070.004",
+      "current_name": "File Deletion",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1070.006": {
+      "input_status": "active",
+      "current_id": "T1070.006",
+      "current_name": "Timestomp",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1014": {
+      "input_status": "active",
+      "current_id": "T1014",
+      "current_name": "Rootkit",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1027": {
+      "input_status": "active",
+      "current_id": "T1027",
+      "current_name": "Obfuscated Files or Information",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1027.002": {
+      "input_status": "active",
+      "current_id": "T1027.002",
+      "current_name": "Software Packing",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1036": {
+      "input_status": "active",
+      "current_id": "T1036",
+      "current_name": "Masquerading",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1055": {
+      "input_status": "active",
+      "current_id": "T1055",
+      "current_name": "Process Injection",
+      "current_tactics": [
+        "TA0005 Stealth",
+        "TA0004 Privilege Escalation"
+      ],
+      "note": ""
+    },
+    "T1055.012": {
+      "input_status": "active",
+      "current_id": "T1055.012",
+      "current_name": "Process Hollowing",
+      "current_tactics": [
+        "TA0005 Stealth",
+        "TA0004 Privilege Escalation"
+      ],
+      "note": ""
+    },
+    "T1218": {
+      "input_status": "active",
+      "current_id": "T1218",
+      "current_name": "System Binary Proxy Execution",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1564": {
+      "input_status": "active",
+      "current_id": "T1564",
+      "current_name": "Hide Artifacts",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1564.004": {
+      "input_status": "active",
+      "current_id": "T1564.004",
+      "current_name": "NTFS File Attributes",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1685": {
+      "input_status": "active",
+      "current_id": "T1685",
+      "current_name": "Disable or Modify Tools",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": ""
+    },
+    "T1685.001": {
+      "input_status": "active",
+      "current_id": "T1685.001",
+      "current_name": "Disable or Modify Windows Event Log",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": ""
+    },
+    "T1685.005": {
+      "input_status": "active",
+      "current_id": "T1685.005",
+      "current_name": "Clear Windows Event Logs",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": ""
+    },
+    "T1690": {
+      "input_status": "active",
+      "current_id": "T1690",
+      "current_name": "Prevent Command History Logging",
+      "current_tactics": [
+        "TA0112 Defense Impairment"
+      ],
+      "note": ""
+    },
+    "T1112": {
+      "input_status": "active",
+      "current_id": "T1112",
+      "current_name": "Modify Registry",
+      "current_tactics": [
+        "TA0112 Defense Impairment",
+        "TA0003 Persistence"
+      ],
+      "note": ""
+    },
+    "T1497": {
+      "input_status": "active",
+      "current_id": "T1497",
+      "current_name": "Virtualization/Sandbox Evasion",
+      "current_tactics": [
+        "TA0005 Stealth",
+        "TA0007 Discovery"
+      ],
+      "note": ""
+    },
+    "T1620": {
+      "input_status": "active",
+      "current_id": "T1620",
+      "current_name": "Reflective Code Loading",
+      "current_tactics": [
+        "TA0005 Stealth"
+      ],
+      "note": ""
+    },
+    "T1003.001": {
+      "input_status": "active",
+      "current_id": "T1003.001",
+      "current_name": "LSASS Memory",
+      "current_tactics": [
+        "TA0006 Credential Access"
+      ],
+      "note": ""
+    },
+    "T1059.001": {
+      "input_status": "active",
+      "current_id": "T1059.001",
+      "current_name": "PowerShell",
+      "current_tactics": [
+        "TA0002 Execution"
+      ],
+      "note": ""
+    }
+  }
+}

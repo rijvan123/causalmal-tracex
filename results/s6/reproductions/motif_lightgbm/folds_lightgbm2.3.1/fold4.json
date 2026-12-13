@@ -1,0 +1,14 @@
+{
+ "accuracy": 0.7470489038785835,
+ "macro_f1": 0.6210001714976453,
+ "n_test": 593,
+ "fold": 4,
+ "lightgbm": "2.3.1",
+ "numpy": "2.5.5",
+ "seconds": 5796.4,
+ "num_trees": 32300,
+ "raw_score_absmax": 12.539113827972127,
+ "num_threads": "1",
+ "script_sha256": "006e6b185046bf6b0ca9ea1508ee4a8e5a2b954b86aabca241900f21b69aaeed",
+ "source": "measured"
+}

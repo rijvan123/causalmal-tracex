@@ -1,0 +1,145 @@
+modality,model,label,class,n_test,f1_mean,f1_sd,source,table,group,n_best,share_best,cited_share,IE_mean,PN_mean,PS_mean,Inv_mean,s_a_mean,verified_gate_share,verified_off_share
+E1,cmt,CausalMal-TraceX,T1003,8.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1021,19.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1036,14.0,0.0377358496189117,0.08437991887331,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1047,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1053,7.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1055,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1059,21.0,0.1082339659333229,0.0678992941975593,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1087,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1110,2.0,0.0554112568497657,0.0818170383572578,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1112,7.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1135,1.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1218,10.0,0.0342245995998382,0.0486241728067398,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1484,1.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1485,1.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1543,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1546,7.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1547,4.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1548,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1555,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1558,6.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1566,4.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1574,8.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,cmt,CausalMal-TraceX,T1685,14.0,0.046264998614788,0.0283899176865816,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1003,8.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1021,19.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1036,14.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1047,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1053,7.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1055,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1059,21.0,0.1599999964237213,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1087,3.0,0.3333333432674408,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1110,2.0,0.3333333432674408,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1112,7.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1135,1.0,0.3333333432674408,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1218,10.0,0.0869565233588218,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1484,1.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1485,1.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1543,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1546,7.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1547,4.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1548,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1555,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1558,6.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1566,4.0,0.222222238779068,1.6660004931168263e-08,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1574,8.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,LogReg,Logistic regression (R0),T1685,14.0,0.0526315793395042,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,180solutions,1698.0,0.0275452099740505,0.0066174948588013,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Ako,1879.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,CWS,1849.0,0.194216251373291,0.0296839494258165,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Conti,1827.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Emotet,1177.0,0.0508857555687427,0.0133136706426739,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Gator,1970.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Maze,1594.0,0.0597564987838268,0.0437401868402957,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Pysa,1597.0,0.013501277193427,0.0035081887617707,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Reconyc,20.0,0.0033983017783612,0.0012054707622155,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Scar,20.0,0.0048781395889818,0.0034454246051609,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Shade,1912.0,0.0286827087402343,0.0082621732726693,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,TIBS,1346.0,0.4750112891197204,0.0069955089129507,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Transponder,2183.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,Zeus,1101.0,0.0083395522087812,0.0077519174665212,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,cmt,CausalMal-TraceX,benign,20781.0,0.9973797798156738,0.0010368516668677,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),180solutions,1698.0,0.0299532320350408,0.0031753836665302,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Ako,1879.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),CWS,1849.0,0.2212555855512619,0.0278682820498943,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Conti,1827.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Emotet,1177.0,0.0509700775146484,0.0139958877116441,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Gator,1970.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Maze,1594.0,0.057371936738491,0.0493041612207889,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Pysa,1597.0,0.0147110242396593,0.0071395514532923,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Reconyc,20.0,0.0021618858445435,0.0012866797624155,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Scar,20.0,0.0039946027100086,0.0019509071717038,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Shade,1912.0,0.0298153106123209,0.0084365596994757,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),TIBS,1346.0,0.4429383277893066,0.070722110569477,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Transponder,2183.0,0.0003639672358985,0.0008138555567711,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),Zeus,1101.0,0.0046001463197171,0.0046860729344189,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E2,VREx,V-REx (R2),benign,20781.0,0.9975153207778932,0.0004758125869557,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,108,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,116,2.0,0.0190476197749376,0.0425917692482471,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,126,8.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,139,1.0,0.1060606092214584,0.0970170348882675,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,181,103.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,218,5.0,0.808080792427063,0.1461595445871353,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,247,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,261,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,30,49.0,0.0232277549803257,0.0344869084656238,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,300,2.0,0.7199999690055847,0.2167948335409164,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,316,2.0,0.1106969714164733,0.0734702944755554,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,334,10.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,381,6.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,407,14.0,0.016666667535901,0.0372678004205226,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,416,14.0,0.2786624431610107,0.0848303064703941,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,439,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,452,6.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,61,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,cmt,CausalMal-TraceX,other,801.0,0.6549786329269409,0.0211158860474824,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),108,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),116,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),126,8.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),139,1.0,0.0552380979061126,0.0757127925753593,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),181,103.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),218,5.0,0.8451881408691406,0.1130218729376792,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),247,3.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),261,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),30,49.0,0.0137931033968925,0.0308423154056072,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),300,2.0,0.5041269659996033,0.1544567644596099,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),316,2.0,0.1627272665500641,0.1599457561969757,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),334,10.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),381,6.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),407,14.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),416,14.0,0.254917562007904,0.0495930463075637,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),439,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),452,6.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),61,2.0,0.0,0.0,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E3,VREx,V-REx (R2),other,801.0,0.7098162770271301,0.0409562997519969,measured,"per class (temporal test, F1 per class, mean and s.d. over seeds)",,,,,,,,,,,
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",file,64.0,0.0848806366047745,0.4005305039787798,0.0215262526762671,0.1515624999999999,0.0824249312537784,0.834375,0.074091597920445,0.0,0.0
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",logging_sensor_control,1.0,0.0013262599469496,0.0106100795755968,0.0402881875634193,1.0,0.0,0.8,0.0,0.0,0.0
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",logon_privilege,43.0,0.0570291777188328,0.3381962864721485,0.0868648643237213,0.341860465116279,0.1008630904485302,0.7837209302325582,0.0267890163744561,0.0,0.0232558139534883
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",module_driver_load,19.0,0.0251989389920424,0.1684350132625994,0.0149005965182655,0.1999999999999999,0.0953236435858084,0.9473684210526316,0.0690078541121241,0.0,0.0
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",network,8.0,0.0106100795755968,0.0384615384615384,0.4984593708068132,0.0999999999999999,0.5599999999999999,0.95,0.0141666666666666,0.0,0.125
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",other,75.0,0.0994694960212201,0.4801061007957559,0.0196428606907526,0.0986666666666666,0.041190476190476,0.9520000000000004,0.0225238095238095,0.0,0.0933333333333333
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",process_access_injection,1.0,0.0013262599469496,0.019893899204244,0.0175950527191162,1.0,0.1,1.0,0.1,0.0,1.0
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",process_execution,34.0,0.0450928381962864,0.3461538461538461,0.4008774296106661,0.2058823529411764,0.495603327483152,0.8676470588235294,0.124502299552954,0.0294117647058823,0.0588235294117647
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",registry,184.0,0.2440318302387268,0.409814323607427,0.0109675924455665,0.4701086956521739,0.2529533137829318,0.9592391304347826,0.0529115077628649,0.0,0.0869565217391304
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",script_command,319.0,0.4230769230769231,0.773209549071618,0.0509086063417801,0.4018808777429467,0.2339510502583503,0.8112852664576803,0.0540039205368115,0.006269592476489,0.006269592476489
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",service_task,5.0,0.006631299734748,0.0106100795755968,0.2572569742798805,1.0,0.24,0.8,0.2,0.0,0.6
+E1,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",wmi_pipes,1.0,0.0013262599469496,0.0039787798408488,0.0759196653962135,1.0,0.0,1.0,0.0,0.0,0.0
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",callbacks,1377.0,0.0136712932626437,0.0461269633247949,0.6960967018951432,0.3751633986928104,0.0662279370935037,0.870806100217865,0.0092875492223182,0.0,0.0
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",dlllist,1594.0,0.0158257381704096,0.1251563710013701,0.0290692060662332,0.8723039575666273,0.0191547964950427,0.7749058971141782,0.0188141841109303,0.0,0.0
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",handles,43400.0,0.430888981553186,0.7329481146124978,0.0931955590556602,0.9810645161290324,0.1122450238938348,0.6287880184331798,0.1094529844025202,0.0,0.0018663594470046
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",ldrmodules,21170.0,0.2101824824765195,0.4754869839756955,0.0913524931939877,0.654887170815906,0.1335203958810702,0.6152054794520548,0.0384886860733493,0.0,0.0025980160604629
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",malfind,12903.0,0.1281050813129207,0.2179265701634201,0.1674093651133947,0.8906258357536543,0.4591043647584292,0.6602418042315741,0.3780546580299617,0.0,0.1114469503216306
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",modules,227.0,0.002253728083239,0.0590635610889378,0.1069472498765075,0.9775330396475772,0.000815887728083,0.3039647577092511,0.000815887728083,0.0,0.0
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",pslist,10311.0,0.1023708822302972,0.7022299001211255,0.0948859786829925,0.8253321695276888,0.0589336398416117,0.3925128503539908,0.0416719595906503,0.0,0.0
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",psxview,5063.0,0.0502670717420226,0.1687119000814122,0.0870109157801945,0.3909827885309548,0.1151343151762986,0.812225952992297,0.1062666895391884,0.0,0.0
+E2,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",svcscan,4677.0,0.0464347411687615,0.472349635630746,0.2668793856713706,0.5289715629677143,0.0336143856882913,0.7204618345093009,0.0046019451776917,0.0,0.0
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",byte_entropy,484.0,0.0935265700483091,0.4471497584541062,0.0413070830808998,0.4715304231985352,0.1228864946833266,0.800206611570248,0.0719048563448028,0.0,0.012396694214876
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",byte_histogram,364.0,0.0703381642512077,0.4067632850241546,0.0400427982113886,0.5433812023646111,0.0711786842211446,0.7554945054945055,0.0358528823741328,0.0,0.0
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",data_directories,185.0,0.0357487922705314,0.3317874396135266,0.0317241240292787,0.7003931203931203,0.064443402445357,0.7772972972972974,0.0183501011494664,0.0,0.0
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",exports,47.0,0.0090821256038647,0.1509178743961352,0.0787139598359452,0.4143502114859873,0.1047855500157887,0.8999999999999998,0.0563883950098649,0.0,0.0
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",general,40.0,0.0077294685990338,0.1690821256038647,0.0198798816185444,0.4147992700729926,0.0322830490508797,0.7875,0.0156021715733253,0.0,0.0
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",header,57.0,0.0110144927536231,0.1967149758454106,0.0220906587415619,0.7578947368421052,0.0468425084389071,0.6,0.0394618733231704,0.0,0.0
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",imports,3447.0,0.6660869565217391,0.7327536231884058,0.0945977617321578,0.7662844559248541,0.6236350771249781,0.8818973020017407,0.5027957164444101,0.0,0.0974760661444734
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",section,397.0,0.0767149758454106,0.2535265700483092,0.1179852002072769,0.6694734316900564,0.3110706831450263,0.8410579345088162,0.1944074265292958,0.0,0.1133501259445843
+E3,,,,,,,measured,"per group (cited activity groups / plugin groups / feature blocks, test attributions)",strings,154.0,0.0297584541062801,0.3113043478260869,0.0345658499433041,0.6345820845820845,0.0489140645375678,0.735064935064935,0.0423872614102974,0.0,0.0

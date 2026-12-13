@@ -1,0 +1,61 @@
+{
+ "dedup": {
+  "benign_rows": 29298,
+  "malware_rows": 28870,
+  "benign_dropped": 67,
+  "malware_dropped": 501,
+  "cross_class_duplicate_vectors": 0
+ },
+ "records": 57600,
+ "benign": 29231,
+ "malicious": 28369,
+ "samples": 2845,
+ "split_counts": {
+  "0": {
+   "calibration": 1695,
+   "fit": 5918,
+   "test": 20781,
+   "validation": 837
+  },
+  "1": {
+   "calibration": 1649,
+   "fit": 5732,
+   "test": 20173,
+   "validation": 815
+  }
+ },
+ "families_in_train_period": [
+  "180solutions",
+  "Ako",
+  "CWS",
+  "Conti",
+  "Emotet",
+  "Gator",
+  "Maze",
+  "Pysa",
+  "Reconyc",
+  "Refroso",
+  "Scar",
+  "Shade",
+  "TIBS",
+  "Transponder",
+  "Zeus"
+ ],
+ "families_only_in_test": [],
+ "years_train": [
+  2006,
+  2018
+ ],
+ "month_strings_cleaned": 10,
+ "plugin_groups": {
+  "pslist": 5,
+  "dlllist": 2,
+  "handles": 13,
+  "ldrmodules": 6,
+  "malfind": 4,
+  "psxview": 14,
+  "modules": 1,
+  "svcscan": 7,
+  "callbacks": 3
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "runner_chunks": 120,
+ "runner_chunk_hours": 8.913055555555555,
+ "hard_deadline_terminations": 11,
+ "job_hours": 7.422708780897988,
+ "peak_rss_mb": 3210.68359375,
+ "note": "job_hours count the completing chunk of each job (time spent in earlier chunks of resumable jobs is not included); runner_chunk_hours sum the duration of every chunk of every lane (lanes ran in parallel on 4 vCPU)"
+}

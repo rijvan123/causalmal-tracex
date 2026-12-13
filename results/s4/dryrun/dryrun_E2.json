@@ -1,0 +1,556 @@
+{
+ "modality": "E2",
+ "subset_size": 3003,
+ "full_size": 57600,
+ "subset_by_split": {
+  "fit": 657,
+  "validation": 100,
+  "calibration": 176,
+  "test": 2070
+ },
+ "label": "dry run (5% subset), not a result",
+ "R0": {
+  "LightGBM": {
+   "fit_s": 0.481,
+   "macro_f1_dry": 0.3518000986355417
+  },
+  "XGBoost": {
+   "fit_s": 0.375,
+   "macro_f1_dry": 0.3334733488278508
+  },
+  "LogReg": {
+   "fit_s": 0.018,
+   "macro_f1_dry": 0.33322749242970334
+  },
+  "MLP": {
+   "fit_s": 0.186,
+   "macro_f1_dry": 0.3168070584445756
+  }
+ },
+ "R0_seconds": 1.1671059131622314,
+ "R1": {
+  "label": "trojan",
+  "TreeSHAP": [
+   [
+    "svcscan",
+    "pslist",
+    "handles"
+   ],
+   [
+    "svcscan",
+    "pslist",
+    "handles"
+   ],
+   [
+    "svcscan",
+    "pslist",
+    "handles"
+   ]
+  ],
+  "IntegratedGradients": [
+   [
+    "handles",
+    "ldrmodules",
+    "svcscan"
+   ],
+   [
+    "handles",
+    "svcscan",
+    "ldrmodules"
+   ],
+   [
+    "handles",
+    "svcscan",
+    "ldrmodules"
+   ]
+  ],
+  "DiCE": [
+   [
+    "svcscan",
+    "handles",
+    "pslist"
+   ],
+   [
+    "svcscan",
+    "handles",
+    "pslist"
+   ]
+  ],
+  "DiCE_seconds": 0.6531333923339844
+ },
+ "R1_seconds": 3.1692187786102295,
+ "R2": {
+  "VREx_fit_s": 0.059072256088256836,
+  "NOTEARS_nodes": 56,
+  "NOTEARS_s": 199.2913303375244,
+  "markov_blanket": [
+   16,
+   44,
+   46
+  ],
+  "TARNet_group": "pslist",
+  "TARNet_ATE_dry": -0.042250506579875946,
+  "TARNet_s": 0.1858222484588623
+ },
+ "R2_seconds": 199.5382421016693,
+ "CMT": {
+  "params": 78274,
+  "params_M": 0.078274,
+  "epochs": 3,
+  "history": [
+   {
+    "epoch": 0,
+    "loss": 16.054536269317115,
+    "h": 4.2192840576171875,
+    "seconds": 0.1823108196258545
+   },
+   {
+    "epoch": 1,
+    "loss": 26.55110426544236,
+    "h": 3.1934242248535156,
+    "seconds": 0.1420149803161621
+   },
+   {
+    "epoch": 2,
+    "loss": 46.262151308799986,
+    "h": 2.4282684326171875,
+    "seconds": 0.17417645454406738
+   }
+  ],
+  "epoch_s": 0.16616741816202799,
+  "fit_s": 0.6203873157501221,
+  "temperature": 0.39997066613937166,
+  "macro_f1_dry": 0.28686145651541595,
+  "edges_kept": 1029,
+  "graph_levels": 35,
+  "tian_pearl": {
+   "trojan|pslist": {
+    "P_y": 0.05,
+    "P_y_cprime": 0.05,
+    "P_y_c": 0.05,
+    "P_c_y": 0.05,
+    "P_cprime_yprime": 0.35,
+    "pn_lb": 0.0,
+    "pn_ub": 1.0,
+    "ps_lb": 0.0,
+    "ps_ub": 0.0,
+    "monotonicity_violation": 0.0
+   },
+   "seconds": 0.2828483581542969
+  },
+  "wrong_calibration_attributions": {
+   "candidates": 48,
+   "scored": 24,
+   "seconds": 15.291472911834717
+  },
+  "verifications": [
+   {
+    "record": 100,
+    "attribution": "benign",
+    "p": 0.9354017376899719,
+    "p_ood": 0.3163841807909605,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "handles",
+     "ldrmodules",
+     "pslist"
+    ],
+    "scores": {
+     "handles": {
+      "IE": 0.014912545680999756,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "ldrmodules": {
+      "IE": 0.014039814472198486,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "pslist": {
+      "IE": 0.008193016052246094,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.014912545680999756,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 0.582970380783081
+   },
+   {
+    "record": 101,
+    "attribution": "benign",
+    "p": 0.9022971391677856,
+    "p_ood": 0.5141242937853108,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "handles",
+     "ldrmodules",
+     "pslist"
+    ],
+    "scores": {
+     "handles": {
+      "IE": 0.02776092290878296,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "ldrmodules": {
+      "IE": 0.008172988891601562,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "pslist": {
+      "IE": 0.0075373053550720215,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.02776092290878296,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 0.6170697212219238
+   },
+   {
+    "record": 102,
+    "attribution": "benign",
+    "p": 0.8754955530166626,
+    "p_ood": 0.5875706214689266,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "handles",
+     "svcscan",
+     "dlllist"
+    ],
+    "scores": {
+     "handles": {
+      "IE": 0.006816685199737549,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "svcscan": {
+      "IE": 0.004923820495605469,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "dlllist": {
+      "IE": 0.0031798481941223145,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.006816685199737549,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 0.610098123550415
+   }
+  ],
+  "gated_s_per_attribution": 0.6038786570231119,
+  "verify_s_per_attribution_K10": 0.6348568598429362,
+  "forced_verifications_K10": [
+   {
+    "record": 100,
+    "attribution": "benign",
+    "p": 0.9354017376899719,
+    "p_ood": 0.3163841807909605,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "handles",
+     "pslist",
+     "psxview"
+    ],
+    "scores": {
+     "handles": {
+      "IE": 0.02489149570465088,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "pslist": {
+      "IE": 0.011965692043304443,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "psxview": {
+      "IE": 0.010479092597961426,
+      "PN": 0.0,
+      "PS": 0.9,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.02489149570465088,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 0.7047481536865234
+   },
+   {
+    "record": 101,
+    "attribution": "benign",
+    "p": 0.9022971391677856,
+    "p_ood": 0.5141242937853108,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "handles",
+     "ldrmodules",
+     "dlllist"
+    ],
+    "scores": {
+     "handles": {
+      "IE": 0.03469592332839966,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "ldrmodules": {
+      "IE": 0.011990368366241455,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "dlllist": {
+      "IE": 0.007376194000244141,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.03469592332839966,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 0.6219754219055176
+   },
+   {
+    "record": 102,
+    "attribution": "benign",
+    "p": 0.8754955530166626,
+    "p_ood": 0.5875706214689266,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "psxview",
+     "handles",
+     "ldrmodules"
+    ],
+    "scores": {
+     "psxview": {
+      "IE": 0.01743149757385254,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "handles": {
+      "IE": 0.00422215461730957,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "ldrmodules": {
+      "IE": 0.0032111406326293945,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.01743149757385254,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 0.5769121646881104
+   }
+  ],
+  "verify_s_per_attribution_K20": 1.1194216410319011,
+  "forced_verifications_K20": [
+   {
+    "record": 100,
+    "attribution": "benign",
+    "p": 0.9354017376899719,
+    "p_ood": 0.3163841807909605,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "handles",
+     "ldrmodules",
+     "svcscan"
+    ],
+    "scores": {
+     "handles": {
+      "IE": 0.056182682514190674,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "ldrmodules": {
+      "IE": 0.022573113441467285,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "svcscan": {
+      "IE": 0.009611129760742188,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.056182682514190674,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 1.1902570724487305
+   },
+   {
+    "record": 101,
+    "attribution": "benign",
+    "p": 0.9022971391677856,
+    "p_ood": 0.5141242937853108,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "ldrmodules",
+     "handles",
+     "dlllist"
+    ],
+    "scores": {
+     "ldrmodules": {
+      "IE": 0.016677141189575195,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "handles": {
+      "IE": 0.01601964235305786,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "dlllist": {
+      "IE": 0.004320740699768066,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.016677141189575195,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 1.0344092845916748
+   },
+   {
+    "record": 102,
+    "attribution": "benign",
+    "p": 0.8754955530166626,
+    "p_ood": 0.5875706214689266,
+    "conformal_set": [
+     0
+    ],
+    "gate": "pass",
+    "cited_groups": [
+     "svcscan",
+     "pslist",
+     "psxview"
+    ],
+    "scores": {
+     "svcscan": {
+      "IE": 0.007265985012054443,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "pslist": {
+      "IE": 0.004615426063537598,
+      "PN": 0.0,
+      "PS": 0.95,
+      "Inv": 1.0,
+      "s": 0.0
+     },
+     "psxview": {
+      "IE": 0.0036935806274414062,
+      "PN": 0.0,
+      "PS": 1.0,
+      "Inv": 1.0,
+      "s": 0.0
+     }
+    },
+    "s_a": 0.0,
+    "IE_best": 0.007265985012054443,
+    "p_v": 1.0,
+    "outcome": "not verified",
+    "seconds": 1.13261079788208
+   }
+  ]
+ },
+ "CMT_seconds": 23.334027767181396,
+ "timing_vs_s0": {
+  "s0_shape": "58,168 x 55",
+  "s0_epoch_s": 0.67,
+  "s0_params_M": 0.2,
+  "cmt_params_M": 0.078274,
+  "subset_fit_records": 657,
+  "subset_epoch_s": 0.16616741816202799,
+  "full_fit_records": 11650,
+  "projected_full_epoch_s": 2.946499880650877,
+  "ratio_to_s0_per_record": 21.957850881775695
+ },
+ "total_s": 227.52898955345154
+}

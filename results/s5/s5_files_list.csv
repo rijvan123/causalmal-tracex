@@ -1,0 +1,21 @@
+File or folder,What it holds
+S5_Record_Experiments_Results_09-Dec-2026.docx,"This record: outcome, run configuration and compute, web re-checks, attribution (P1, P2), causal-attribution precision (P3), verification, coverage and abstention (P4, P5), anti-forensic and tamper detection, external checks, leakage (P6), learned structure, provenance, memorisation and cost, case study, figures and tables, decisions D1–D7, deviations, files, carry-forward"
+Table2_Datasets_Provenance_Splits_Interventions.docx / .csv; Table3_Tiers_Ablations_Verification.docx / .csv; Table3_full_all_models.csv,"Tables 2 and 3 with titles above, notes below and description paragraphs; the full Table 3 lists every R0 model"
+Supplementary_Tables_S4-S7.docx,"Supplementary Tables S4–S7 (per class and group; sensitivity, seed variance and external checks; per period; interventions and ATT&CK v20.1 crosswalk) with titles, notes and descriptions; CSV versions in results/supplementary_tables/"
+S5_captions_descriptions.docx / .csv,"Captions and description paragraphs (R10) of Figs. 7–10, Tables 2–3, Supplementary Figs. S1–S8 and Supplementary Tables S4–S7, with word counts, links to O1–O3 and DR, and data sources"
+s5_experiments_results.zip and .sha256,"Whole code tree (including the unchanged S4 modules), logs, results, README and requirements (no raw data, work arrays or keys)"
+s5_working_data.zip and .sha256,"Bootstrap arrays, verification and P3 records, privacy arrays, job records, CausalMal-TraceX weights and prediction arrays for redrawing Figs. 7–10 at S6–S9 (working data for the author, not for redistribution)"
+"README.txt, requirements.txt",Layout and run order; pinned package versions (PyTorch CPU index named)
+figures/,"Figs. 7–10 and Supplementary Figs. S1–S8 as PDF, EPS, 300-dpi PNG and TIFF; S5_Figure_QA.csv (size, smallest font and line, text-overlap check); greyscale check of Supplementary Fig. S1"
+results/attribution/,"Macro-F1, MCC, ROC-AUC, PR-AUC, TPR at fixed FPR, ECE and FAR with 95% CIs per modality, model and evaluated set"
+results/tests/,"P1 shortcut reliance, P2 non-inferiority and superiority, P3 precision and tests, Wilcoxon, DeLong and McNemar, base-rate PR-AUC, AUT, baseline selection on validation data"
+results/verification/,"P4 coverage, P5 false verification by seed and period, risk–coverage, K and edge-threshold sweeps, gate α sweep, verification by variant, tamper detection"
+results/external/,"O2 analysed in place, D3 cross-source and Linux cross-platform checks, re-fetch SHA-256 checks of frozen files"
+results/provenance/,"Data Provenance Log addendum (118 Linux Sysmon logs first acquired at S5), signed acquisition ledger and its close record"
+"results/leakage/, results/supplementary/","P6 E1 re-randomisation; near-duplicates, graph edge stability, learning curves, seed variance, per-class and per-group results, window-length sensitivity"
+"results/ledger/, results/privacy/, results/cost/, results/compute/",Ledger overhead and tamper tests; membership inference and distance to closest record; CPU cost against K; job and chunk compute
+results/case/,"End-to-end case study E1-0747: report, timeline, attributions and its own signed ledger"
+results/supplementary_tables/,CSV versions of Supplementary Tables S4–S7
+"results/s5_carry_forward.txt, results/s5_files_list.csv",Carry-forward paragraph (≤ 150 words) and this list
+scripts/,"Code created or changed at S5: causalmal_tracex/s5/ (experiments), causalmal_tracex/models/ (baselines, CausalMal-TraceX, data container), plots/, scripts/ (tables, captions, provenance addendum, compute, QA, record), run/ (orchestration); the unchanged S4 modules are in the zip and in the S4 folder"
+logs/,"Runner logs per lane, driver log, analysis, figure and table build logs, pip install log and freeze, web re-checks of published baselines"

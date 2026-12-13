@@ -1,0 +1,41 @@
+{
+ "descriptors_with_windows_xml": 802,
+ "after_dedup": 793,
+ "merged_duplicates": 9,
+ "dated_incidents": 792,
+ "groups": 783,
+ "multi_incident_groups": 2,
+ "cross_period_duplicates_removed": 1,
+ "split_counts": {
+  "test": 332,
+  "fit": 325,
+  "calibration": 90,
+  "validation": 45
+ },
+ "test_periods": {
+  "": 460,
+  "2025H1": 29,
+  "2025H2": 114,
+  "2026H1": 149,
+  "2026H2": 40
+ },
+ "split_date_ranges": {
+  "calibration": [
+   "2023-11-23",
+   "2024-12-26"
+  ],
+  "fit": [
+   "2020-06-23",
+   "2023-04-24"
+  ],
+  "test": [
+   "2025-01-06",
+   "2026-12-04"
+  ],
+  "validation": [
+   "2023-04-24",
+   "2023-11-23"
+  ]
+ },
+ "no_technique_label": 108
+}

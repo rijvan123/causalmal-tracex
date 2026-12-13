@@ -1,0 +1,10 @@
+{
+ "purpose": "Diagnostic for the gap between the measured (LightGBM 4.7.0) and reported MOTIF LightGBM accuracy: fold 1 of the authors' protocol, the authors' parameters, 10 boosting rounds, one thread (script lgbm_version_timing.py)",
+ "runs": [
+  {"lightgbm": "4.7.0", "rounds": 10, "seconds": 128.7, "s_per_round": 12.87, "fold1_acc": 0.1113, "n_train": 2371, "n_test": 593, "classes": 323, "raw_score_absmax": 15620.802100606958},
+  {"lightgbm": "2.3.1", "rounds": 10, "seconds": 411.7, "s_per_round": 41.17, "fold1_acc": 0.5919, "n_train": 2371, "n_test": 593, "classes": 323, "raw_score_absmax": 8.325875009279756}
+ ],
+ "reading": "With LightGBM 4.7.0 the raw class scores reach about 1.6e4 after 10 rounds (diverging leaf values); with 2.3.1 they stay below 9 and fold-1 accuracy is 0.59 after 10 of the script's 100 rounds. Timing includes CPU contention with other S6 jobs.",
+ "date_utc": "2026-12-10",
+ "source": "measured"
+}

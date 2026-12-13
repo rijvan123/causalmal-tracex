@@ -1,0 +1,2 @@
+pairs,identical_rankings,same_top1,prec3_s5,prec3_s6,hit1_s5,hit1_s6,source
+200,188,188,0.056666666666666664,0.056666666666666664,0.045,0.045,measured

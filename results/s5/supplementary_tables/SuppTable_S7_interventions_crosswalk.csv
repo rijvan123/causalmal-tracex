@@ -1,0 +1,47 @@
+family,attack_v20_1_basis,modality,operator,intensities,benign_causes_matched,parameters,part,technique_v20_1,name_v20_1,tactics_v20_1,legacy_ids_mapped_here,role,source
+Missingness (nuisance),-,E1,"MCAR, MAR, MNAR over cells, event types, windows, channels (visible: NaN + mask)","0.1, 0.3, 0.5, 0.7, 0.9","collector buffer loss, outages, filters","MAR covariate: observed volume (events per s, previous window, other columns); MNAR: own value; logistic slope 2 with calibrated intercept",intervention specification,,,,,,
+Missingness (nuisance),-,"E2, E3","MCAR, MAR, MNAR over features and plugin/feature groups (NaN + mask)","0.1, 0.3, 0.5, 0.7, 0.9",failed or partial acquisition,MAR covariate: record size sum log(1+|x|),intervention specification,,,,,,
+Log clearing,T1685.005,E1,remove all events of one channel before the clearing time; keep or remove 1102/104,"0.1, 0.3, 0.5, 0.7, 0.9","log rotation, size limit (remove variant); administrator clearing (keep variant)",clearing time = rate quantile of the channel's event times,intervention specification,,,,,,
+Logging disabled or modified,"T1685.001, T1685, T1690",E1,"silence a channel, a provider or 25% of event types from the switch-off time; silent or visible (4719 / Sysmon 16 / 7040)","0.1, 0.3, 0.5, 0.7, 0.9","service restart, collector outage",switch-off time = (1 - rate) quantile of the target's event times,intervention specification,,,,,,
+File deletion,T1070.004,E1,remove Sysmon 11/15/2 artefacts of a share of dropped files; unlogged or logged (Sysmon 23),"0.1, 0.3, 0.5, 0.7, 0.9",temporary-file clean-up,E3: a deleted file has no record (stated limit),intervention specification,,,,,,
+Timestomping (simulated),T1070.006,E1,"shift a share of Sysmon file events by +-U(1 h, 30 d), record IDs unchanged","0.1, 0.3, 0.5, 0.7, 0.9","clock drift, time-zone errors",detector: record order vs time order per host and channel (2 s tolerance),intervention specification,,,,,,
+Memory hiding,"T1014, T1055, T1055.012, T1564",E2,"push psxview, malfind, ldrmodules features a share of the way to a benign training record (tamper) or drop those plugin groups (missing)","0.1, 0.3, 0.5, 0.7, 0.9","plugin failure, smear in live acquisition",benign reference = random training benign record,intervention specification,,,,,,
+Packing and obfuscation,"T1027.002, T1027",E3,"replace (or mask) a share of string, section and import features with UPX-style template values","0.1, 0.3, 0.5, 0.7, 0.9",legitimate packers and installers,template from EMBER feature hashing (sklearn FeatureHasher),intervention specification,,,,,,
+Header tampering,T1027 (related),E3,random COFF time-stamp and zeroed version fields in a share of records,"0.1, 0.3, 0.5, 0.7, 0.9",build tools that zero time-stamps,11 numeric header fields,intervention specification,,,,,,
+Replay (real incidents),legacy labels mapped to v20.1,E1,remove what the recorded action destroyed: channel events before 1102/104; channel after it was disabled; creation artefacts of deleted files,as recorded,-,times from the forwarded logs; n fixed at S4,intervention specification,,,,,,
+Semi-synthetic injection,technique of the donor incident,E1,"insert the activity windows of a single-technique incident into a background trace without that technique, at a random offset",1 donor segment per record,-,true cause = injected windows and their activity groups,intervention specification,,,,,,
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1685.005,Clear Windows Event Logs,Defense Impairment,T1070.001,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1685.001,Disable or Modify Windows Event Log,Defense Impairment,T1562.002,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1685,Disable or Modify Tools,Defense Impairment,T1054; T1089; T1562; T1562.001; T1562.006,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1690,Prevent Command History Logging,Defense Impairment,T1148; T1562.003,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1070.004,File Deletion,Stealth,T1107,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1070.006,Timestomp,Stealth,T1099,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1014,Rootkit,Stealth,,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1055,Process Injection,Stealth;Privilege Escalation,,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1055.012,Process Hollowing,Stealth;Privilege Escalation,T1093,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1564,Hide Artifacts,Stealth,,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1564.004,NTFS File Attributes,Stealth,T1096,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1027,Obfuscated Files or Information,Stealth,,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1027.002,Software Packing,Stealth,T1045,intervention (anti-forensic),ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1003,OS Credential Dumping,Credential Access,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1021,Remote Services,Lateral Movement,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1036,Masquerading,Stealth,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1047,Windows Management Instrumentation,Execution,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1053,Scheduled Task/Job,Execution;Persistence;Privilege Escalation,T1168,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1059,Command and Scripting Interpreter,Execution,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1087,Account Discovery,Discovery,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1098,Account Manipulation,Persistence;Privilege Escalation,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1110,Brute Force,Credential Access,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1112,Modify Registry,Defense Impairment;Persistence,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1135,Network Share Discovery,Discovery,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1218,System Binary Proxy Execution,Stealth,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1484,Domain or Tenant Policy Modification,Defense Impairment;Privilege Escalation,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1485,Data Destruction,Impact,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1543,Create or Modify System Process,Persistence;Privilege Escalation,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1546,Event Triggered Execution,Privilege Escalation;Persistence,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1547,Boot or Logon Autostart Execution,Persistence;Privilege Escalation,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1548,Abuse Elevation Control Mechanism,Privilege Escalation,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1555,Credentials from Password Stores,Credential Access,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1558,Steal or Forge Kerberos Tickets,Credential Access,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1566,Phishing,Initial Access,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)
+,,,,,,,ATT&CK legacy-to-v20.1 crosswalk,T1574,Hijack Execution Flow,Stealth;Execution,,E1 head,ATT&CK STIX v20.1 revoked-by relations (S0 crosswalk)

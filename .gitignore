@@ -1,0 +1,9 @@
+# Author: Rijvan Beg <rijvan.beg@gmail.com>
+__pycache__/
+*.pyc
+.venv/
+data/
+keys/
+*.pem
+*.key
+work/

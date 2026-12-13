@@ -1,0 +1,48 @@
+{
+ "protocol": "MOTIF benchmarks/lgbm.py: families with > 1 sample, 5-fold stratified CV (random_state 42)",
+ "script_sha256": "006e6b185046bf6b0ca9ea1508ee4a8e5a2b954b86aabca241900f21b69aaeed",
+ "folds": [
+  {
+   "fold": 1,
+   "n_test": 593,
+   "accuracy": 0.23946037099494097,
+   "macro_f1": 0.13792542508023994,
+   "macro_f1_present": 0.15056400984854876
+  },
+  {
+   "fold": 2,
+   "n_test": 593,
+   "accuracy": 0.22596964586846544,
+   "macro_f1": 0.133174036420343,
+   "macro_f1_present": 0.1462303145007688
+  },
+  {
+   "fold": 3,
+   "n_test": 593,
+   "accuracy": 0.08094435075885328,
+   "macro_f1": 0.02347823964161205,
+   "macro_f1_present": 0.02347823964161205
+  },
+  {
+   "fold": 4,
+   "n_test": 593,
+   "accuracy": 0.10792580101180438,
+   "macro_f1": 0.033440313999715164,
+   "macro_f1_present": 0.033440313999715164
+  },
+  {
+   "fold": 5,
+   "n_test": 592,
+   "accuracy": 0.22635135135135134,
+   "macro_f1": 0.1396199527123122,
+   "macro_f1_present": 0.1561463960945859
+  }
+ ],
+ "accuracy_mean": 0.17613030399708307,
+ "accuracy_sd": 0.07538075169236626,
+ "macro_f1_mean": 0.09352759357084448,
+ "macro_f1_sd": 0.05955020276359937,
+ "seconds": 803.9288327693939,
+ "lightgbm": "4.7.0",
+ "source": "measured"
+}

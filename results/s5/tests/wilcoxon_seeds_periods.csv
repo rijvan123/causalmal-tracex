@@ -1,0 +1,4 @@
+modality,comparison,pairs,median_diff,n,W,p,r_rb,source
+E1,CausalMal-TraceX vs Logistic regression (R0),20,-0.015552395023405552,17,18.0,0.00384521484375,-0.7647058823529411,measured
+E2,CausalMal-TraceX vs V-REx (R2),15,0.00035684555768966675,15,48.0,0.52447509765625,0.2,measured
+E3,CausalMal-TraceX vs V-REx (R2),20,-0.0034156404435634613,20,88.0,0.5458755493164062,-0.1619047619047619,measured

@@ -1,0 +1,76 @@
+{
+ "E2": {
+  "total_s": 227.53130316734314,
+  "timing_vs_s0": {
+   "s0_shape": "58,168 x 55",
+   "s0_epoch_s": 0.67,
+   "s0_params_M": 0.2,
+   "cmt_params_M": 0.078274,
+   "subset_fit_records": 657,
+   "subset_epoch_s": 0.16616741816202799,
+   "full_fit_records": 11650,
+   "projected_full_epoch_s": 2.946499880650877,
+   "ratio_to_s0_per_record": 21.957850881775695
+  },
+  "cmt_macro_f1_dry": 0.28686145651541595,
+  "verify_K10_s": 0.6348568598429362,
+  "verify_K20_s": 1.1194216410319011,
+  "outcomes": [
+   "not verified",
+   "not verified",
+   "not verified"
+  ]
+ },
+ "E3": {
+  "total_s": 41.97254538536072,
+  "timing_vs_s0": {
+   "s0_shape": "3,095 x 2,381",
+   "s0_epoch_s": 0.42,
+   "s0_params_M": 5.4,
+   "cmt_params_M": 0.114585,
+   "subset_fit_records": 115,
+   "subset_epoch_s": 0.02500001589457194,
+   "full_fit_records": 1439,
+   "projected_full_epoch_s": 0.31282628584599154,
+   "ratio_to_s0_per_record": 1.6019678922091132
+  },
+  "cmt_macro_f1_dry": 0.0,
+  "verify_K10_s": 0.22948376337687174,
+  "verify_K20_s": 0.4651702245076497,
+  "outcomes": [
+   "abstain",
+   "abstain",
+   "abstain"
+  ]
+ },
+ "E1": {
+  "total_s": 1238.8323471546173,
+  "timing_vs_s0": {
+   "s0_shape": "40,000 x 256",
+   "s0_epoch_s": 1.34,
+   "s0_params_M": 1.1,
+   "cmt_params_M": 0.270696,
+   "subset_fit_records": 17,
+   "subset_epoch_s": 5.123648802439372,
+   "full_fit_records": 323,
+   "projected_full_epoch_s": 97.34932724634807,
+   "ratio_to_s0_per_record": 8996.749433607325
+  },
+  "cmt_macro_f1_dry": 0.0696969696969697,
+  "verify_K10_s": 38.76331877708435,
+  "verify_K20_s": 53.18078168233236,
+  "outcomes": [
+   "abstain",
+   "abstain",
+   "abstain"
+  ]
+ },
+ "ledger": {
+  "merkle_root": "0fbbb5fade2258d6f77ebd169d6560e6ece15ac19057caef01c9a51a6d8b5734",
+  "n_entries": 27,
+  "timestamp": "2026-12-08T20:47:00Z",
+  "signature_ed25519": "bc87343772670bb87aeba5228e057c54d8cca438fa676708d1a5a06138862c0461434e7c4257345b100e30fc61cda1de2473f42e3ac1e0ded95908576b63530d",
+  "public_key_ed25519": "c6284491eaf10d31d37e2cf567ea531e2f1c4894a2e76505ce93c8c442f24613",
+  "signing": "local Ed25519 key; no RFC 3161 service"
+ }
+}

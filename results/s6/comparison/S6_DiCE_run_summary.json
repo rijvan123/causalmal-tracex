@@ -1,0 +1,10 @@
+{
+ "dice_records": 403,
+ "dice_seeds": 5,
+ "dice_found_share": 0.830272952853598,
+ "dice_status": {
+  "found": 1673,
+  "none (UserConfigValidationException)": 284,
+  "none (TimeoutError)": 58
+ }
+}
